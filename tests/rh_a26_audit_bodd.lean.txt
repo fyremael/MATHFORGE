@@ -1,0 +1,9 @@
+import Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ClassCounting.BOdd
+#check UpperTheory.V.ZK.bOdd
+#print axioms UpperTheory.V.ZK.bOdd
+#print axioms PositivityTheory.KB.bOdd_zk
+#print axioms PositivityTheory.KB.bStarOdd
+#print axioms PositivityTheory.KB.sBStarOdd_of
+#print axioms PositivityTheory.KB.sWtOdd_of
+#print axioms PositivityTheory.KB.sSurj_of
+#print axioms PositivityTheory.KB.JoinReconstruction.key
