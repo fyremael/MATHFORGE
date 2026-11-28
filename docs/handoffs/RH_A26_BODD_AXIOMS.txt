@@ -1,0 +1,8 @@
+UpperTheory.V.ZK.bOdd : UpperTheory.V.ZK.BOdd
+'UpperTheory.V.ZK.bOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositivityTheory.KB.bOdd_zk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositivityTheory.KB.bStarOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositivityTheory.KB.sBStarOdd_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositivityTheory.KB.sWtOdd_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositivityTheory.KB.sSurj_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositivityTheory.KB.JoinReconstruction.key' depends on axioms: [propext, Classical.choice, Quot.sound]
