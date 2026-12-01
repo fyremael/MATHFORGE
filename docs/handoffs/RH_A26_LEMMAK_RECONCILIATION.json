@@ -1,0 +1,23 @@
+{
+  "counts": {
+    "both": 14667,
+    "warning_associated": 13242,
+    "external_disagreement": 1
+  },
+  "unexplained": [],
+  "external_differences": [
+    "Formalism/LocalToGlobal/SiegelLatticeTheory/CokernelGLCounts/RankPointCounts/LocModel.lean"
+  ],
+  "external_manifest_sha256": {
+    "project-oleans.sha256": "375cbee2fc3fc0f5088ef2e6dc9a5ac5530924310dc62422ec65aac9dc4c1d25",
+    "sandbox-project-oleans.sha256": "51319e37e06fd80dc16cdbe3380e13967603cc36d529389f835ca48076c24859"
+  },
+  "reconciliation_sha256": "88814023fb036f1ce262440e5a951518fa24951867da418861331b2f3aa1de00",
+  "logs": {
+    "lemma-full-build.log": "94bc0623ce88231a11cde6060a570b23f9f9d18e6fd1f0783eb9c4a35258ccb8",
+    "lemma-joined-axioms.log": "04728ea2d46c6deadf5d0211e51da9a3f70d9fe869157cb0c81be8bb84483702",
+    "lemma-target-checker.log": "9fc12356fb6e7c0df76b393d4d1ca670026c36ea38624007fb2654bfd39a469a",
+    "compiler.log": "d8e076778f4e082f4b4bad7fc6dd88b57f89a7b76b4c5efdb8f426a4da10e4e0"
+  },
+  "time": "2026-12-01T12:11:54.274487+00:00"
+}

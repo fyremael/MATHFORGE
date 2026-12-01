@@ -1,0 +1,21 @@
+# RH-A26: original four-input Lemma K replay closeout
+
+Controller [#577](https://github.com/grandchallenge/MATHFORGE/issues/577); supersedes the resource boundary in [#648](https://github.com/grandchallenge/MATHFORGE/pull/648). This is bounded original-source execution evidence, not certification of RH/GRH or independent exhaustive checking of the entire archive.
+
+Original archive SHA256 9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc; original project closure manifest 9f71c63126f9863a87780f04df30ad7d0a7346d43e64d351367a58487019eacd. Lean v4.33.1, pinned dependencies and guarded SSD workspace retained. The typed GCL composition audit SHA256 63490e49599c3cfeef3e87544415e50d7fb926b2b2ad6bbf56cc91a8ddc9d6ab is included as text. No submitted third-party source or compiled binary is redistributed.
+
+## Replay
+
+The recurring OverIx load failure was diagnosed from mmap ENOMEM and the old 65530 mapping ceiling. Human Steward raised vm.max_map_count to 262144. Readback and guarded resume: captures 0ced112f3e63443290bca6a5d32ed7f8 and 267e8913eb8547cba87e6805aa3127bd. The live OverIx process exceeded the old limit (65609 mappings, 48dba3d9aa624544b4aeee2fe3b2566b); the module compiled in 215 seconds (13b76a299ae84b3ba94a377d312cb8bd). No original source edit was needed.
+
+The exact target LemmaKOfLitN build succeeded (36615 Lake jobs, distinct from 27910 original project modules). The typed four-input composition checks gcl_original_lemmaK_join : exists CK : Real, UpperTheory.V.LemmaK CK, using bOdd, the admitted original Poitou-Tate composition, top_locfin and top_tate. Both the original lemma and joined theorem print precisely propext, Classical.choice, Quot.sound. Separate leanchecker -v replay of LemmaKOfLitN and LocModel returned zero. Build, axiom, checker and supervisor exits all zero (f0de124920d5460285293724c81c0c2d). Original project modules are compiled/reused at the pinned source; official pinned dependency cache is not an independently rebuilt kernel/dependency closure.
+
+## Artifact reconciliation
+
+Every one of the 27910 original project source digests was checked again against the pinned manifest, archive digest rechecked, all dependency pins checked, and every local olean hashed against both external manifests. Reconciliation exit zero (f6acd6812e1144e693585ef18429100e). 14667 artifacts match both external manifests; 13242 local differences are associated with a recorded compiler warning, which is correlation and not an explanation of the bytes. One previously known external disagreement is LocModel. Its local SHA256 48f7fa76dc23ebae7dff5845fa1c19d7a03db0c1600bd89539d9c476de1e80fb differs from both external values b55278e22939409c55d8085f8b9d26431b3bef5132a5b07166ec8fd4c4092ae4 and 612ca2f7fae47c832214d298427ec1fcdf7f35861402f7b9de200042801afda7; original source SHA256 0e803b1cff09973786d8f1b72a8d1730948b7701df1acfc3a7ab1db45033efb5. Local target checker success is not reconciliation of external byte discrepancies. No further unmatched local artifacts lacking recorded warnings, and no other external disagreements. All distinctions are retained in the TSV and JSON. Ledger SHA256 88814023fb036f1ce262440e5a951518fa24951867da418861331b2f3aa1de00.
+
+The full log and compiler log digests are in the JSON; local captures are OS-account-only, not independent execution attestation. The earlier failed attempts remain in the append-only build log. Source-semantic and full headline proof verification remain open. No MATHCERT certification or claim promotion.
+
+## Documentary closeout
+
+Public correction #3904 deployed. Public #3905 exact head 54eaccd2c1cf175fac5a5da72c9755f729a940ce merged 3afb4de5267333822336052a36c4bef8c87ecd10; protected bytes and both live new sections plus Arithmatex wrappers confirmed (7c014d42f4764c33a7f2ba9ab527a272). Targeted browser paint attempts timed out and are not claimed as passing. Reviewer classifier repair #3907 merged e859069b6371ffadc531ad6b035bfdd5e11aa671, exact head 26a735f3a5258b38b711dc8fcb292d4d332c9465; 73 local regression tests, all required protected checks green, exact protected byte readback 7b77c07ca30e4f628037905bc0fe7084, actual review lookup 0cf1f639e9a741ec8e61951510a842e7. No approval authority or protected check changed; no retroactive pass for historical failed classifier job.
