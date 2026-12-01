@@ -1,0 +1,15 @@
+import Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ClassCounting.BOdd
+import Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ClassCounting.LemmaKOfLitN
+import CompanionTheory.AutomorphicTheory.PadicCyclotomicFields.GcohTop
+import Development.WeilBound.CoreStatements.PublishedTheorems.PoitouTateDuality.PoitouTateNineTerm.PoitouTateNormalisedHolds
+import Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.PoitouTateDualityOfNormalised
+
+theorem gcl_original_lemmaK_join : ∃ CK : ℝ, UpperTheory.V.LemmaK CK :=
+  UpperTheory.V.ZK.lemmaK UpperTheory.V.ZK.bOdd
+    (GlobalTheory.PoitouTateConj.poitouTateDuality_of_normalised
+      PositivityTheory.Lit1.PTN.poitouTateNormalised_holds)
+    CompanionTheory.LocalTateOrthogonality.Gcoh.top_locfin
+    CompanionTheory.LocalTateOrthogonality.Gcoh.top_tate
+#check gcl_original_lemmaK_join
+#print axioms UpperTheory.V.ZK.lemmaK
+#print axioms gcl_original_lemmaK_join
