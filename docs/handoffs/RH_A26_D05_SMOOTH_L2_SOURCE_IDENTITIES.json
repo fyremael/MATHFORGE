@@ -1,0 +1,18 @@
+{
+  "Formalism/RealPlaceAnalysis/RealPlaceTaylor/CartanInvolutionConjTransposeMul.lean": "735feb92b7136c951293b1fac175e2fde71d444273ec045683b183185b76be8a",
+  "Formalism/RealPlaceAnalysis/RealPlaceTaylor/CasComm.lean": "655b25ef229bc36c312142e3885a290157bbd4bfe0d28683a5d4ec9e5feabeb3",
+  "Formalism/RealPlaceAnalysis/RealPlaceTaylor/ComplexificationHolds.lean": "d6c602772eee6c38a957206f839285aa955cd64da6e270705d365cfd2f8d8f93",
+  "Formalism/RealPlaceAnalysis/RealPlaceTaylor/ComplexifiedDerivativeCommutator.lean": "1fb3988073800b608239a3776b3167ca136730025ffb455fe25d18374cdcc55e",
+  "Formalism/RealPlaceAnalysis/RealPlaceTaylor/IntegrableComplexContinuousBoundedSupport.lean": "077b591f471642da4a6ffa2b9c3113979fda47bad5e9c59d3606f1a43b20170c",
+  "Formalism/RealPlaceAnalysis/RealPlaceTaylor/ModularCharacterEqOneOnExpHermitian.lean": "9c2b8a28f1ab8364092934f21e45594fa9abbc648fffb4cc08abac71c510779d",
+  "Formalism/RealPlaceAnalysis/RealPlaceTaylor/RightDerivativeZeroOutsideSupport.lean": "2c4f75ecfe667517ca5fabed739536ee3985317e19a51a2e5e0ae14ba5b544e4",
+  "Formalism/RealPlaceAnalysis/SmoothVectorGrowthBound.lean": "57b02421688f2bdad43d7ffe7e6ac4fee4e866f5ed6d72ab4840bfcad7ce89e5",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/DiscreteSeriesExistence/ClassTwoEntries.lean": "0b4e509313b927a9aeaf6057f059dc1f2d833cd72e13eb030efc56fda5b33ace",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/DiscreteSeriesExistence/ContDiffOnZeroOfContinuousOn.lean": "0c461a32db5dffd1ad1137b18fb1c2c21a8b01dab975e4f68d53d594e24188a7",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/DiscreteSeriesExistence/EqZeroOfDatumEmbeddingEqZero.lean": "64668aad388c4db4934b02888d7a356a2c6a3962a14a3129de6054b2df9a4b91",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/DiscreteSeriesExistence/IsSmoothL2OfCasimirEigen.lean": "4f78dc993e1a304fc129e5a34957cd3ee1e5be4a7f0ca5796c470c5ce195a8c4",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/DiscreteSeriesExistence/MeasurePreservingMulRight.lean": "268e640184bf7352a60bc00e9a473b7352e4eb6e3ca92b560af6773375cfcf24",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/DiscreteSeriesExistence/RightDerivativeToL2.lean": "8828af8806f6fb4c1cc68a92b88488364460c28f62778434efd3e03d5bb03c19",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/DiscreteSeriesExistence/RregRep.lean": "c9ff009ce3feb246dc4fbd76c1bc1fabb7f241e45760bad0a278ab4ca487e66a",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/DiscreteSeriesExistence/SlmPhiCont.lean": "018c773f13aa2a8952d62d48268094c9d4c3270655106d93bf24bd9862751648"
+}
