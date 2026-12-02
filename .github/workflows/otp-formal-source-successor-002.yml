@@ -179,7 +179,15 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          (cd landrun-src && go build -trimpath -o ../landrun ./cmd/landrun)
+          # Reproduce the exact protected landrun digest with the compiler
+          # observed in the successful 2026-11-18 replay (44233666220).
+          # Do not accept runner-default Go drift or relax the digest gate.
+          (
+            cd landrun-src
+            export GOTOOLCHAIN=go1.24.13
+            test "$(go version)" = "go version go1.24.13 linux/amd64"
+            go build -mod=readonly -trimpath -o ../landrun ./cmd/landrun
+          )
           (cd lean4export-src && lake build)
           (cd nanoda-src && cargo build --release --locked)
           chmod +x ci/otp_landrun_argv_adapter.sh
