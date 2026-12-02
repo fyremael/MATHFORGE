@@ -1,0 +1,23 @@
+{
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/BochnerInequality/LayerWeight.lean": "f971942808b1063a97a3cb0ee6b728a7cc813c132ab1c8fe48b9ad4b0c652beb",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/BochnerInequality/Weights.lean": "5ed5efb8dba00f705062522e317c556ef0bc5538c29858061e3ce7132580e1e6",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/DiscreteSeriesExistence/CFPrime.lean": "e0deab815d14153171fa0e179c7472601eca1252dd892dd9def90574920af4fb",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/DiscreteSeriesExistence/CFPrimeA.lean": "9e7cfe9e4d7eab8d66d694d77364564135ae3f630cf256e45b4dbe74d6539589",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/DiscreteSeriesExistence/CFPrimeB.lean": "11c84f9de714c89166ed0ffce489c02e4d6b9b5249731f9bb8db8c8887faec85",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/DiscreteSeriesExistence/CompactIsDSUniqueOfCas.lean": "117af1087d56ab5e352b77c7029aaa49cb031393e72337018b0ffb5f56f6a432",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/DiscreteSeriesExistence/VNormSqLowKSubRootLt.lean": "05c1786fe0245170606395408dcce3773283dde38d2f94b1b517bbc70c74f181",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/HighestWeights/PRVComponents.lean": "68f1b0dd1f654b060cf3f651695ee97e7e91d8f01ae73f9690bdd9a4c2c88146",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/HighestWeights/PRVComponents/ParthasarathyTensorMatrix.lean": "adaa0b19197dddcd655f407622a66fbc1b62c6f6e27400ed364478e0ce88d66d",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/TensorRepresentations/CARKinv.lean": "3f61dcac9e615bb04010e2130b7260dd1408b9cf474fb30fdb70fcb8a90c8ea6",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/TensorRepresentations/CARSqB.lean": "885b83c643c86b01b5d6ddf38243a84c3432a01095b9e8f4faeb2dcc9cc263a5",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/TensorRepresentations/CARUnit.lean": "214d00acbb6031b48a214aca9ce4005cb61ae874bc461e488ff1cf8eb9ef03ea",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/TensorRepresentations/CarSumSqZeroOfAnti.lean": "396dbf446136c7bf543d84e6a7bc9c297abe7a5cdb0e1d9270285875184ba79a",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/TensorRepresentations/CsqDdPt.lean": "c260a39a3067572f1f50c97930acb4e49d7fbdc29962bb331c79df3c37155209",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/TensorRepresentations/InhabCAR.lean": "b272851ee3ed9571595ef68e45f7e92d13e756c5eaa905287d3e39d87e930c08",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/TensorRepresentations/LowFock.lean": "d8990ef1266d520523717003c1337452ea999e1e3a5402e63bded427f9ff9ebb",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/TensorRepresentations/LowFockA.lean": "d21a8cbc58b1e1684a57df18789912930d88a28452105aa3cfc641ef8745420a",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/TensorRepresentations/LowFockB.lean": "48c7293c70bf52743ac17a62fcc2553ed279859b043f12dd33e9baa85a948088",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/TensorRepresentations/LowFockC.lean": "595dbc519ffc4b07f9f3ac775e93c833ff88638ea87961a12e01598ede9fe69d",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/TensorRepresentations/LowFockD.lean": "275eef624d583fd9d090bc6dae1919108293d4606a730df65363ccfe3ed04532",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/TensorRepresentations/LowFockE.lean": "ca502b678a01aabebfaac70e3a26b819f4dc3c1cf711434780737b86b827a5ac"
+}
