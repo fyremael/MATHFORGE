@@ -9,7 +9,7 @@ Source checkpoint 2026-12-03; all digests SHA-256 of retrieved PDF bytes.
 | Bellaïche–Dimitrov, On the eigencurve at classical weight one points | https://arxiv.org/pdf/1301.0712v2 | 03b142852499b21378455bd41da29b05e63528108db91867e8b776da1ec3271a |
 | Coleman, Classical and overconvergent modular forms of higher level | https://www.numdam.org/item/JTNB_1997__9_2_395_0.pdf | c5e7a6eb9a6d78c826ab422cf748f08eb17e51eef646f56e8fba3c70fc28c88b |
 | Howe, Slope classicality via completed cohomology | https://arxiv.org/pdf/2111.15576v1 | 7ef1b46e10256027c0835f79b6609e25f0fb1d6943546bf60d529ebb41dc1c54 |
-| Colmez–Wang, La conjecture principale ... (author PDF KE.pdf; use actual document heading rather than inferring edition from filename) | https://webusers.imj-prg.fr/~pierre.colmez/KE.pdf | 2e8ca214f3682dc54b3563b7527e4c3de953a858b12b1db9beffa21e1623693e |
+| Colmez–Wang, Une factorisation de la cohomologie complétée et du système de Beilinson-Kato (author PDF) | https://webusers.imj-prg.fr/~pierre.colmez/KE.pdf | 2e8ca214f3682dc54b3563b7527e4c3de953a858b12b1db9beffa21e1623693e |
 
 ## 1. Geometric input and strict slope bound
 
