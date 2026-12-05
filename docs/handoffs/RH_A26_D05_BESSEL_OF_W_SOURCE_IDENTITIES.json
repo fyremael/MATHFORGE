@@ -1,0 +1,23 @@
+{
+  "Formalism/HermitianCurvature/HermitianCurvatureProofs/BesselNonvanishingFromL2.lean": "5e3efe2eab05b694a0985fce9b620d4ae482ff1caf81ff996ed32fa6d2cc721e",
+  "Formalism/HermitianCurvature/HermitianCurvatureProofs/ReproducingFormulaReduction.lean": "6482cda5d0642fbae96fa78c19d3d5c93fa8a243f4fef64371984e3beeaf1c04",
+  "Formalism/LocalToGlobal/SiegelLatticeTheory/BesselDiscreteSeries/DecInfPf.lean": "2a086a2d2535d4bb3687f53bf090d5adfda12b3d35ce042a70542b32b39d15a3",
+  "Formalism/LocalToGlobal/SiegelLatticeTheory/BesselDiscreteSeries/DecLowPf.lean": "e002c063d88042e1831a6787065e4d1e95fb6f4aed89af896dbbbad94f0efecf",
+  "Formalism/LocalToGlobal/SiegelLatticeTheory/FlagStabilizerTensors/LocWSOf.lean": "22c7aa90373b1200b5c339cddf35a8b88b3234ef14caa7a0badf116e68d6fe42",
+  "Formalism/LocalToGlobal/SiegelLatticeTheory/FlagStabilizerTensors/RootLatticeThresholds/BesselOfWPf.lean": "a6f7f2d2de0f118a80a9f7a43e400fdb81f27b1fdea89e98396c5b1e0e00ba72",
+  "Formalism/LocalToGlobal/SiegelLatticeTheory/FlagStabilizerTensors/RootLatticeThresholds/DoubleCosetBesselBoundOfBesselUniq.lean": "9eff29c6abe72fb921e9b8cd44bdef2b738135cdda434620ec05e9d5959bc3c3",
+  "Formalism/LocalToGlobal/SiegelLatticeTheory/FlagStabilizerTensors/RootLatticeThresholds/LocScalarPf.lean": "72e7b32a5126c33e48b11af925bc1fbac4c2b947471a47d959d095ac67b9af9f",
+  "Formalism/LocalToGlobal/SiegelLatticeTheory/FlagStabilizerTensors/RootLatticeThresholds/LocUniq.lean": "b7f66487dd5d2febf57a165aa785b37cc14bc2cdb2fe09992dbab9296e4df463",
+  "Formalism/LocalToGlobal/SiegelLatticeTheory/FlagStabilizerTensors/RootLatticeThresholds/LocUniqGen.lean": "a2b4f7f0d9fb0281d349d8398d74630fa1cdb1f167657ef1839492b7f7a1f7ab",
+  "Formalism/LocalToGlobal/SiegelLatticeTheory/FlagStabilizerTensors/RootLatticeThresholds/WuDecayAll.lean": "bfaf16b72e07ab47ff00e9a00ed9f35c0728737e3cd6b9d3a0465a5857cafc3c",
+  "Formalism/LocalToGlobal/SiegelLatticeTheory/FlagStabilizerTensors/RootLatticeThresholds/WuDecayClosed.lean": "94f2ceee7d21523d66f2f7c201c00f0fe9611b57b959f3f447281eb0ca2cc4f1",
+  "Formalism/LocalToGlobal/SiegelLatticeTheory/HaarTransversals/UnitaryHaarProducts/LocalWeightCharts/AKindR.lean": "085268a6096e1711f3465664496df641047c4c901fe5f7f91685d29a7f6e6bc3",
+  "Formalism/LocalToGlobal/SiegelLatticeTheory/HaarTransversals/UnitaryHaarProducts/LocalWeightCharts/Unfold.lean": "20bc38289b6fa7751bfad5c1b1088b7513c88db6d92eee8c7f2541dd9c85d6e6",
+  "Formalism/PeriodIntegrals/BesselMapUniq.lean": "43591d0dacafdfc35c35b426ca2c46a5b2e1576816d935e0fbdb77da0655e60f",
+  "Formalism/PeriodIntegrals/BesselPeriodGGP.lean": "7b7806b16b14c74d19d43b4a242a093b6fef281ce7c35c79c0abdce69627a50b",
+  "Formalism/PeriodIntegrals/HaarDefs.lean": "f2377a55871ec57573de868332dc8055a08ec26366af85507309864a41ff60e7",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/InfinitesimalDecay/DecBoundJOfSigLam.lean": "207f0ab8e11bbee1074a6c64ab357307fb0aa8527e711b4674602101c3197eac",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/InfinitesimalDecay/DecBoundJSigLam.lean": "918fa1b27ab8fd610d7b58400de1077d694ed9e592a8141466cd0f688aba4317",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/InfinitesimalDecay/DecBoundOfCompact.lean": "775469c6f20ba105c8c49886af50d26c5991422aba78aa5c3f39ea931260cac9",
+  "ReciprocityTheory/ReductiveGroups/DiscreteSeries/InfinitesimalDecay/PmInduction.lean": "a94a132b0accbb632887fa21359b462f9bb0ec8cfeb3e7a64aceb8c7786ded50"
+}
