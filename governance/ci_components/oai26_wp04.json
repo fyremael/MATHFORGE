@@ -9,7 +9,9 @@
       "tests/test_openai_math_wp04_first_wave.py",
       "sources/OPENAI-MATH-2026/WP04_FIRST_WAVE_12_CASE_CRITICAL_GUARDS.json",
       "sources/OPENAI-MATH-2026/WP04_DETERMINISTIC_RANDOM_BASELINE_3.json",
-      "tests/test_openai_math_wp04_critical_guards.py"
+      "tests/test_openai_math_wp04_critical_guards.py",
+      "sources/OPENAI-MATH-2026/reviews/validate_wp04_wave19.py",
+      "sources/OPENAI-MATH-2026/reviews/WP04_FINAL_RECONCILIATION_NOTES.json"
     ],
     "prefixes": [],
     "test_prefixes": []

@@ -52,7 +52,7 @@ def check(data):
         must(len(got) >= threshold, "selection undersampled: "+key)
     excluded = {int(x) for x in ids if x not in sel["random_baseline"]}
     ranks = sorted((hashlib.sha256((PREFIX + f"{n:03d}").encode()).hexdigest(), f"{n:03d}")
-                   for n in range(1, 373) if n not in excluded)
+                   for n in sorted(map(int, families)) if n not in excluded)
     expected = [f for _, f in ranks[:3]]
     must(sel["random_baseline"] == expected, "seeded sample changed after seeing outcome")
     must(sel["random_baseline_ordered_sha256"] == [x[0] for x in ranks[:3]], "seed hash changed")
