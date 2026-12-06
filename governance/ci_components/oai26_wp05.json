@@ -6,7 +6,12 @@
   "paths": {
     "exact": [
       "sources/OPENAI-MATH-2026/WP05_FIRST_WAVE_372_FAMILY_VERDICT_LEDGER.json",
-      "tests/test_openai_math_wp05_first_wave.py"
+      "tests/test_openai_math_wp05_first_wave.py",
+      "sources/OPENAI-MATH-2026/reviews/build_wp05_final_reconciliation.py",
+      "sources/OPENAI-MATH-2026/reviews/WP05_FINAL_RECONCILIATION_INPUTS.json",
+      "sources/OPENAI-MATH-2026/reviews/WP05_FINAL_RECONCILED_372_FAMILY_VERDICTS.json",
+      "sources/OPENAI-MATH-2026/reviews/WP05_FINAL_RECONCILIATION_REPORT.md",
+      "tests/test_openai_math_wp05_final_reconciliation.py"
     ],
     "prefixes": [],
     "test_prefixes": []
