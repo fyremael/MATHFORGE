@@ -11,7 +11,16 @@
       "sources/OPENAI-MATH-2026/reviews/WP05_FINAL_RECONCILIATION_INPUTS.json",
       "sources/OPENAI-MATH-2026/reviews/WP05_FINAL_RECONCILED_372_FAMILY_VERDICTS.json",
       "sources/OPENAI-MATH-2026/reviews/WP05_FINAL_RECONCILIATION_REPORT.md",
-      "tests/test_openai_math_wp05_final_reconciliation.py"
+      "tests/test_openai_math_wp05_final_reconciliation.py",
+      "sources/OPENAI-MATH-2026/reviews/build_wp00_final_counting.py",
+      "sources/OPENAI-MATH-2026/reviews/WP00_FINAL_COUNTING_DISCREPANCY.json",
+      "sources/OPENAI-MATH-2026/reviews/build_wp01_final_replay.py",
+      "sources/OPENAI-MATH-2026/reviews/WP01_FINAL_RECOVERY_INPUTS.json",
+      "sources/OPENAI-MATH-2026/reviews/WP01_FINAL_CORPUS_REPLAY_REGISTER.json",
+      "sources/OPENAI-MATH-2026/reviews/build_wp05_programme_closure.py",
+      "sources/OPENAI-MATH-2026/reviews/WP05_PROGRAMME_CLOSURE.json",
+      "sources/OPENAI-MATH-2026/reviews/WP05_PROGRAMME_CLOSURE_REPORT.md",
+      "tests/test_openai_math_programme_closure.py"
     ],
     "prefixes": [],
     "test_prefixes": []
