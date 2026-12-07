@@ -1,0 +1,19 @@
+{
+  "schema_version": "2.0.0",
+  "provider_id": "ANT-MATH-2026",
+  "snapshot_id": "ANT-MATH-6BB031D7",
+  "inventory_count": 555,
+  "unit": "comparator theorem/configuration pair",
+  "projects": {
+    "3sum-apsp": 137,
+    "eth": 2,
+    "isp-hilbert-spaces": 3,
+    "lattices": 385,
+    "vp-vnp": 5,
+    "zeta23": 23
+  },
+  "assurance": {
+    "SOURCE_LOCKED": 555
+  },
+  "claim_boundary": "Source-locked comparator-target metadata, not an elaborated theorem type or proof. No semantic equivalence, novelty, Programme authority, result, Claim Ledger mutation or certification is established."
+}

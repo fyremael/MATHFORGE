@@ -4,7 +4,14 @@ on:
   pull_request:
     paths:
       - ".github/workflows/formal-conjectures-replay.yml"
-      - "catalog/**"
+      # Expensive source extraction is required for FC/RM changes and shared
+      # normalization/admission changes, not unrelated source-only shards.
+      - "catalog/build_semantic_catalog.py"
+      - "catalog/entries/formal-conjectures-*.jsonl"
+      - "catalog/entries/researchmath-*.jsonl"
+      - "catalog/providers/FC-GDM-*.json"
+      - "catalog/providers/RM-AMPHORA-*.json"
+      - "catalog/manifest.json"
       - "governance/external_sources.json"
       - "formal_sources/formal_conjectures/**"
       - "schemas/**"
@@ -104,7 +111,7 @@ jobs:
             --exclude=docstring,moduleDocstrings \
             > ../../replay/FC-GDM-002-FULL-INVENTORY.json
 
-      - name: Replay complete two-provider semantic catalog
+      - name: Replay complete provider-neutral semantic catalog
         run: |
           set -euo pipefail
           curl --fail --location --silent --show-error \
@@ -115,6 +122,8 @@ jobs:
           python catalog/build_semantic_catalog.py build-formal-conjectures \
             --checkout upstream/formal-conjectures \
             --inventory replay/FC-GDM-002-FULL-INVENTORY.json
+          python catalog/build_openai_math_provider.py build
+          python catalog/build_anthropic_math_provider.py build
           python catalog/build_semantic_catalog.py finalize
           python catalog/build_semantic_catalog.py verify
           git diff --exit-code -- catalog governance/external_sources.json schemas
