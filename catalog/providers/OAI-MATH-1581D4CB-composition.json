@@ -1,0 +1,12 @@
+{
+  "schema_version": "2.0.0",
+  "provider_id": "OAI-MATH-2026",
+  "snapshot_id": "OAI-MATH-1581D4CB",
+  "inventory_count": 719,
+  "unit": "indexed manuscript title",
+  "family_count": 372,
+  "assurance": {
+    "SOURCE_LOCKED": 719
+  },
+  "claim_boundary": "This provider indexes pinned manuscript titles and provenance, not theorem texts. No Lean proof replay, statement equivalence, novelty, Programme authority, MATHSOLVE result, Claim Ledger mutation or MATHCERT certification is established."
+}

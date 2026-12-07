@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0.0",
+  "snapshot_id": "ANT-MATH-6BB031D7",
+  "provider_id": "ANT-MATH-2026",
+  "revision": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+  "admitted_at": "2026-12-07T12:37:01Z",
+  "admission_basis": {
+    "revision_kind": "exact_commit",
+    "benchmark_tag": null,
+    "tag_exception_reason": "Immutable public Git revision, not a benchmark release."
+  },
+  "source_objects": [
+    {
+      "locator": "sources/ANT26/SOURCE_LOCK.json",
+      "sha256": "57f8630cf6cccea4780ab4a4f2561955f7484f5fa0f4e2badfaea34d23dcec4a"
+    },
+    {
+      "locator": "sources/ANT26/SOURCE_OBJECTS.jsonl",
+      "sha256": "2c312d9182942f3b223b654102d2e70f38332580ad30611822126cd6c7d8e5cb"
+    }
+  ],
+  "inventory_count": 555,
+  "catalog_shards": [
+    {
+      "path": "catalog/entries/anthropic-math-00000.jsonl",
+      "entry_count": 555,
+      "byte_length": 1233493,
+      "sha256": "8b97eb486cdaf239aaf4eda42a3b4ba29b7d2c70ce7dee014c6e8d2b6220c4f0",
+      "first_catalog_id": "GCL-CAT-ANT-7EBDCC565CA98B54B18FE56CFFA310E4CDB4E3C76BAEF7864543220B60D9C9C2",
+      "last_catalog_id": "GCL-CAT-ANT-82EEE986AD05A0322A2057ACA5846F2F74731C1000A4E9889CAA42618C2924A1"
+    }
+  ],
+  "replay": {
+    "adapter": "catalog/build_anthropic_math_provider.py",
+    "adapter_version": "1.0.0",
+    "command": "python catalog/build_anthropic_math_provider.py build",
+    "environment": [
+      "Python >=3.11; protected ANT26 source lock and inventory"
+    ],
+    "deterministic": true
+  },
+  "claim_boundary": "Source-locked comparator-target metadata, not an elaborated theorem type or proof. No semantic equivalence, novelty, Programme authority, result, Claim Ledger mutation or certification is established."
+}

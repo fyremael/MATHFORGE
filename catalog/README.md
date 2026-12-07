@@ -2,6 +2,14 @@
 
 This directory is MATHFORGE's provider-neutral, content-addressed intake catalog. It separates immutable source accounting from semantic review and from every downstream form of mathematical authority.
 
+## Provider-neutral research corpus
+
+The common catalogue is the provenance layer of a mathematical knowledge corpus spanning external providers and GCL's independent research. Source identity is not a measure of mathematical authority. Retain heterogeneous counting units (manuscript titles, research problems, formal declaration records, comparator-target pairs); never sum them as unique proved theorems.
+
+For subsequent semantic work, bind each reviewed proposition to its exact source object and edition, definitions, assumptions, quantified variables and conclusion. Keep proof evidence and mathematical correspondence separate. Record weaker/stronger/equivalent statements, conflicts and separating witnesses as reviewed typed relations; lexical matches are proposals only. A useful research obligation identifies a target, an available proposition, the missing mathematical implication or bridge, and acceptance evidence for discharging it. Bind any compositional reuse to the precise hypotheses and evidence of the reused result. MATHSOLVE owns local theorem spines and proof debt; MATH-CORE reads provenance-bound nodes and typed edges without mutating the Claim Ledger. MATHCERT certification remains separate.
+
+Initial integration retains all ResearchMath, Formal Conjectures and OpenAI records and adds Anthropic comparator-target metadata. Counts: 14,056 + 3,232 + 719 + 555 = 18,562 records; not a census of mathematical results. OpenAI's admitted WP03–WP05 evidence and Anthropic's source lock remain separately scoped evidence. Existing Google COGENTIC, Erdős, Ten Proofs and GCL domain research should be integrated by exact claim references and reviewed relations, not by copying or promoting entire source trees. The next substantive work is statement-level concordance for overlapping complexity claims (ETH and VP/VNP), extracting useful bridge obligations across the providers and relevant GCL targets. No new experiment or comparative cohort is authorized by this architecture alone.
+
 ## Assurance ladder
 
 1. `SOURCE_LOCKED` preserves an exact source object.
@@ -67,6 +75,18 @@ DeepMind Formal Conjectures:
 ```text
 lake exe extract_names FormalConjectures --exclude=docstring,moduleDocstrings > <inventory.json>
 python catalog/build_semantic_catalog.py build-formal-conjectures --checkout <pinned-checkout> --inventory <inventory.json>
+```
+
+OpenAI Math (pinned manuscript-title metadata and composition summary):
+
+```text
+python catalog/build_openai_math_provider.py build
+```
+
+Anthropic Formal Math (pinned comparator-target metadata and composition summary):
+
+```text
+python catalog/build_anthropic_math_provider.py build
 ```
 
 Finalize and verify:

@@ -107,6 +107,12 @@ def build() -> dict:
         "claim_boundary": CLAIM,
     }
     write_json(ROOT / "catalog" / "providers" / f"{SNAPSHOT}.json", manifest)
+    write_json(ROOT / "catalog" / "providers" / f"{SNAPSHOT}-composition.json", {
+        "schema_version": "2.0.0", "provider_id": PROVIDER, "snapshot_id": SNAPSHOT,
+        "inventory_count": len(listed), "unit": "indexed manuscript title",
+        "family_count": len(data["families"]), "assurance": {"SOURCE_LOCKED": len(listed)},
+        "claim_boundary": CLAIM,
+    })
     return manifest
 
 if __name__ == "__main__":

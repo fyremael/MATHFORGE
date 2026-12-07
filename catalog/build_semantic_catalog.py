@@ -33,6 +33,7 @@ RM_SOURCE_SHA256 = "3f6c96d18925a47ac223555717226c5408cc9c75e07a1e96bddcffde8a06
 FC_PROVIDER = "FC-GDM"
 FC_SNAPSHOT = "FC-GDM-85F86371"
 OAI_SNAPSHOT = "OAI-MATH-1581D4CB"
+ANT_SNAPSHOT = "ANT-MATH-6BB031D7"
 FC_REVISION = "85f863718beeec7b58a3a1926ee92e3472bc2020"
 EXCLUDED_INFERENCES = [
     "programme_status", "semantic_equivalence", "proof", "novelty",
@@ -504,14 +505,14 @@ def build_formal_conjectures(args: argparse.Namespace) -> None:
 
 
 def finalize(args: argparse.Namespace) -> None:
-    manifests = [load_json(PROVIDER_DIR / f"{snapshot}.json") for snapshot in (RM_SNAPSHOT, FC_SNAPSHOT, OAI_SNAPSHOT)]
+    manifests = [load_json(PROVIDER_DIR / f"{snapshot}.json") for snapshot in (RM_SNAPSHOT, FC_SNAPSHOT, OAI_SNAPSHOT, ANT_SNAPSHOT)]
     total = sum(int(item["inventory_count"]) for item in manifests)
     public = sum(int(item["inventory_count"]) for item in manifests)
     write_json(ROOT / "catalog" / "manifest.json", {
         "schema_version": SCHEMA_VERSION,
-        "catalog_release_id": "GCL-CATALOG-THREE-PROVIDER-001",
+        "catalog_release_id": "GCL-CATALOG-FOUR-PROVIDER-001",
         "generated_at": args.generated_at,
-        "provider_snapshots": [RM_SNAPSHOT, FC_SNAPSHOT, OAI_SNAPSHOT],
+        "provider_snapshots": [RM_SNAPSHOT, FC_SNAPSHOT, OAI_SNAPSHOT, ANT_SNAPSHOT],
         "total_entries": total,
         "public_entries": public,
         "assurance_vocabulary": ["SOURCE_LOCKED", "NORMALIZED_REPLAYED", "SEMANTICALLY_REVIEWED", "CAMPAIGN_CONCORDANT"],
@@ -606,6 +607,15 @@ def catalog_validation_errors() -> list[str]:
             errors.append(f"{catalog_id}: unknown relation references {sorted(missing)}")
         if entry_tiers[catalog_id] == "CAMPAIGN_CONCORDANT" and not (references & reviewed_campaign_relations):
             errors.append(f"{catalog_id}: campaign-concordant tier lacks a human-reviewed campaign relation")
+    # ANT metadata must be reproducible from the protected source objects, without proof execution.
+    try:
+        try:
+            from .build_anthropic_math_provider import check
+        except ImportError:
+            from build_anthropic_math_provider import check
+        check()
+    except (RuntimeError, OSError, ValueError, KeyError) as exc:
+        errors.append(f"Anthropic metadata replay: {exc}")
     return errors
 
 
@@ -628,7 +638,7 @@ def parse_args() -> argparse.Namespace:
     fc.add_argument("--inventory", type=Path, required=True)
     fc.add_argument("--admitted-at", default="2026-09-22T06:34:00Z")
     final = sub.add_parser("finalize")
-    final.add_argument("--generated-at", default="2026-10-23T21:45:49Z")
+    final.add_argument("--generated-at", default="2026-12-07T12:37:01Z")
     sub.add_parser("verify")
     return parser.parse_args()
 

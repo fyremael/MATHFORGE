@@ -148,6 +148,53 @@
         "A known source-revision discordance affects family 342; all family-level theorem/definition concordance is a separate qualification."
       ],
       "claim_boundary": "The admitted source is a bibliographic manuscript-title catalogue only; no theorem statement, semantic equivalence, formal proof, programme promotion, Claim Ledger authority, novelty or mathematical certification follows from provider admission."
+    },
+    {
+      "provider_id": "ANT-MATH-2026",
+      "legacy_source_ids": [],
+      "source_class": "formal_statement_repository",
+      "upstream": {
+        "locator": "anthropics/formal-math",
+        "url": "https://github.com/anthropics/formal-math"
+      },
+      "admitted_snapshot": {
+        "snapshot_id": "ANT-MATH-6BB031D7",
+        "revision": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+        "manifest_path": "catalog/providers/ANT-MATH-6BB031D7.json"
+      },
+      "observatory": {
+        "observed_revision": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+        "observed_at": "2026-12-07T12:37:01Z",
+        "admission_state": "ADMITTED_CURRENT"
+      },
+      "adapter": {
+        "path": "catalog/build_anthropic_math_provider.py",
+        "version": "1.0.0",
+        "replay_command": "python catalog/build_anthropic_math_provider.py build"
+      },
+      "refresh_policy": {
+        "observation_schedule": "weekly",
+        "admission_schedule": "monthly",
+        "event_triggers": [
+          "corrected_misformalization",
+          "licensing_change",
+          "campaign_change",
+          "security_concern"
+        ],
+        "automatic_admission": false
+      },
+      "licensing": {
+        "software": "Apache-2.0 root repository",
+        "content": "Apache-2.0 root repository; paper-by-paper rights not separately adjudicated",
+        "third_party": "Source metadata only; imported bibliographies and dependencies retain their own terms",
+        "disposition": "metadata_only"
+      },
+      "visibility": "public_metadata_only",
+      "reliability_limitations": [
+        "Configured target names are not elaborated theorem types or independent proof receipts.",
+        "Lattices is manual-only and not submitted to Palomar at this revision."
+      ],
+      "claim_boundary": "Source-locked comparator target metadata only; no Programme status, mathematical proof, semantic equivalence, novelty, campaign authority or certification."
     }
   ],
   "authority_boundary": "This MATHFORGE registry is the canonical provider and admitted-snapshot authority. Observation never changes admitted identity. Catalog assurance is provenance and review metadata only; it cannot create a MATHSOLVE result, mutate the MATH-CORE Claim Ledger, or issue a MATHCERT certificate."
