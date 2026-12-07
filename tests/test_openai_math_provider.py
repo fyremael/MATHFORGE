@@ -17,7 +17,7 @@ class SourceOnlyProviderTests(unittest.TestCase):
         self.assertEqual(row["licensing"]["disposition"], "metadata_only")
         self.assertFalse(row["refresh_policy"]["automatic_admission"])
         manifest = json.loads((ROOT / "catalog/manifest.json").read_text())
-        self.assertEqual(manifest["total_entries"], 18007)
+        self.assertEqual(manifest["total_entries"], sum(json.loads((ROOT / "catalog/providers" / (s + ".json")).read_text())["inventory_count"] for s in manifest["provider_snapshots"]))
         self.assertIn(SNAPSHOT, manifest["provider_snapshots"])
         snapshot = json.loads((ROOT / "catalog/providers" / (SNAPSHOT + ".json")).read_text())
         self.assertEqual(snapshot["inventory_count"], 719)
@@ -34,6 +34,8 @@ class SourceOnlyProviderTests(unittest.TestCase):
 
     def test_pinned_builder_reproduces_committed_bytes(self):
         manifest_path = ROOT / "catalog/providers" / (SNAPSHOT + ".json")
+        composition_path = manifest_path.with_name(SNAPSHOT + "-composition.json")
+        before_composition = composition_path.read_bytes()
         before = manifest_path.read_bytes()
         manifest = json.loads(before)
         shard_bytes = {s["path"]: (ROOT / s["path"]).read_bytes() for s in manifest["catalog_shards"]}
@@ -43,6 +45,7 @@ class SourceOnlyProviderTests(unittest.TestCase):
         )
         self.assertEqual(completed.returncode, 0, msg=completed.stdout + completed.stderr)
         self.assertEqual(before, manifest_path.read_bytes())
+        self.assertEqual(before_composition, composition_path.read_bytes())
         for p, b in shard_bytes.items():
             self.assertEqual(b, (ROOT / p).read_bytes(), msg=p)
 

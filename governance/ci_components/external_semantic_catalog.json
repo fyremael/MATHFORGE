@@ -1,0 +1,28 @@
+{
+  "contract_id": "GCL-CIR-001",
+  "version": "1.0.0",
+  "component_id": "external_semantic_catalog",
+  "owner": "MATHFORGE external mathematical catalogue",
+  "paths": {
+    "exact": [
+      "tests/test_anthropic_catalog.py",
+      "tests/test_openai_math_provider.py",
+      "catalog/build_anthropic_math_provider.py",
+      "catalog/build_openai_math_provider.py",
+      "catalog/build_semantic_catalog.py",
+      "catalog/manifest.json",
+      "governance/external_sources.json"
+    ],
+    "prefixes": [
+      "catalog/providers/",
+      "catalog/entries/"
+    ],
+    "test_prefixes": []
+  },
+  "depends_on": [
+    "ci_routing"
+  ],
+  "checks": [
+    "forge-reconnaissance"
+  ]
+}
