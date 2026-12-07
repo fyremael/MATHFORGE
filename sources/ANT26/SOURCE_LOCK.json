@@ -1,0 +1,1231 @@
+{
+  "claim_boundary": "SOURCE_LOCK_ONLY__NO_SEMANTIC_EQUIVALENCE__NO_GCL_PROOF_REPLAY__NO_CERTIFICATION",
+  "commit": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+  "counts": {
+    "bytes": 81230184,
+    "comparator_configs": 10,
+    "definition_config_pairs": 0,
+    "files": 6584,
+    "lean_files": 6480,
+    "pdf_files": 7,
+    "projects": 6,
+    "theorem_config_pairs": 555,
+    "unique_blobs": 6571
+  },
+  "inventory_path": "SOURCE_OBJECTS.jsonl",
+  "inventory_sha256": "2c312d9182942f3b223b654102d2e70f38332580ad30611822126cd6c7d8e5cb",
+  "license_root": {
+    "bytes": 11357,
+    "git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+    "mode": "100644",
+    "path": "LICENSE",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "projects": [
+    {
+      "comparators": [
+        {
+          "blob": "09adbb14924dcaa8569b1f526486050d6dfb0797",
+          "config": {
+            "challenge_module": "Challenge.XiPrime",
+            "definition_names": [],
+            "enable_nanoda": true,
+            "permitted_axioms": [
+              "propext",
+              "Quot.sound",
+              "Classical.choice"
+            ],
+            "solution_module": "Solution.XiPrime",
+            "theorem_names": [
+              "xiPrime_zeros_in_open_critical_strip",
+              "xiPrime_over_xi_re_pos",
+              "xiPrime_simple_zeros_on_critical_line",
+              "xiPrime_simple_zeros_on_critical_line_cumulative",
+              "xiPrime_simple_zeros_on_critical_line_quartic",
+              "xiPrime_simple_zeros_on_critical_line_quartic_cumulative"
+            ]
+          },
+          "module_objects": [
+            {
+              "bytes": 5468,
+              "git_blob": "631c0a3302b20c512f8e41bddba51cebd6a701a8",
+              "mode": "100644",
+              "path": "zeta23/Challenge/XiPrime.lean",
+              "sha256": "bdc9e83074a0638c88b6768c55305bb4d7da8267bfed3cc0449edcc7c8fa2dfc"
+            },
+            {
+              "bytes": 2839,
+              "git_blob": "b5763ff3d75f649f72a3aa5bbee000f73644194c",
+              "mode": "100644",
+              "path": "zeta23/Solution/XiPrime.lean",
+              "sha256": "0192f2cb65d19c23fbdfbe0906444be66acc114cf9bd87fb8b482aaf0b537137"
+            }
+          ],
+          "path": "zeta23/comparator-xiprime.json",
+          "sha256": "ae449af0b33ed20482ddd9405dacdab061d4826b08765f4555f14d5062f5feff"
+        },
+        {
+          "blob": "0fc12ebb8b21a74de5d30fd598e1f1ad1094ca2e",
+          "config": {
+            "challenge_module": "Challenge",
+            "definition_names": [],
+            "enable_nanoda": true,
+            "permitted_axioms": [
+              "propext",
+              "Quot.sound",
+              "Classical.choice"
+            ],
+            "solution_module": "Solution",
+            "theorem_names": [
+              "two_thirds_on_critical_line",
+              "two_thirds_on_critical_line_cumulative",
+              "two_thirds_simple_on_critical_line",
+              "two_thirds_simple_on_critical_line_cumulative",
+              "five_sixths_distinct",
+              "five_sixths_distinct_cumulative",
+              "montgomery_taylor_on_critical_line",
+              "montgomery_taylor_simple_on_critical_line_mult",
+              "montgomery_taylor_simple_on_critical_line_mult_cumulative",
+              "montgomery_taylor_distinct_mult",
+              "montgomery_taylor_distinct_mult_cumulative",
+              "dirichlet_two_thirds_on_critical_line",
+              "dirichlet_two_thirds_simple_on_critical_line",
+              "dirichlet_five_sixths_distinct",
+              "dirichlet_montgomery_taylor_on_critical_line",
+              "dirichlet_montgomery_taylor_simple_on_critical_line_mult",
+              "dirichlet_montgomery_taylor_distinct_mult"
+            ]
+          },
+          "module_objects": [
+            {
+              "bytes": 13335,
+              "git_blob": "6da17cdcf6ca29c831279867fc9908850df90f8b",
+              "mode": "100644",
+              "path": "zeta23/Challenge.lean",
+              "sha256": "6f2a4ba95ab8c5319e541a1cc1b3699c0ae8cef23ea8e68f958e11b07281761e"
+            },
+            {
+              "bytes": 7318,
+              "git_blob": "bd5dd641b10983884cafb0a4d7d964a10de32d11",
+              "mode": "100644",
+              "path": "zeta23/Solution.lean",
+              "sha256": "ba75f3cd7092764060089160e1458aee59e1f2f9913ab98994a492a112c3c815"
+            }
+          ],
+          "path": "zeta23/comparator.json",
+          "sha256": "610d95c6c84f13b3e2238b476fe45f0b28567108f536f67a0b9ed1586a2c68f1"
+        }
+      ],
+      "formalization_yaml_objects": [
+        {
+          "bytes": 14180,
+          "git_blob": "27542f31268d77ac2f040b0a3c0f1d08d974d8d8",
+          "mode": "100644",
+          "path": "zeta23/formalization.yaml",
+          "sha256": "07d6fb33253544c7c8356d68132f6f6ea6563da1cb12626d5089d769f971e927"
+        }
+      ],
+      "lean_files": 326,
+      "manifest_object": {
+        "bytes": 3200,
+        "git_blob": "af9ef405e4e292f2e0176b12b6cb66f547575314",
+        "mode": "100644",
+        "path": "zeta23/lake-manifest.json",
+        "sha256": "1847b362e15efd927e75aa8b5442e491f998e4a3f730f9dcaca9841f2957c448"
+      },
+      "mathlib_revision": "51e6992efd06126df61a496bebf8f49482a4e129",
+      "notice_object": {
+        "bytes": 1343,
+        "git_blob": "8de3803673ccab52dd029d6b9942f4f410c57fe4",
+        "mode": "100644",
+        "path": "zeta23/NOTICE",
+        "sha256": "ed2ce108e56fea7a6abccdd81329e489116d759096ea7d0d51098edbaf72a3f3"
+      },
+      "pdf_objects": [],
+      "project": "zeta23",
+      "provider_status": "PROVIDER_REPORTED_MACHINE_CHECKED_NOT_GCL_REPLAYED",
+      "readme_object": {
+        "bytes": 26989,
+        "git_blob": "302fa9094863279d0ec83fca012d2b7bf59d5ccd",
+        "mode": "100644",
+        "path": "zeta23/README.md",
+        "sha256": "b92f3ebfedb8ce299c3b18239e9a165af751fd89b32e07922c099087b52f9889"
+      },
+      "source_files": 347,
+      "toolchain": "leanprover/lean4:v4.33.0-rc2",
+      "toolchain_object": {
+        "bytes": 29,
+        "git_blob": "c084c7fbe586b0276863b66f16d2955a43bc3fc6",
+        "mode": "100644",
+        "path": "zeta23/lean-toolchain",
+        "sha256": "0d3c76ccd8772d8bcbe207241421a760312b71a6aa82f84194391fdf5cb026d6"
+      }
+    },
+    {
+      "comparators": [
+        {
+          "blob": "b901620e46d200d756c2243b90465f050d97c385",
+          "config": {
+            "challenge_module": "Challenge.EndStatement",
+            "definition_names": [],
+            "enable_nanoda": true,
+            "permitted_axioms": [
+              "propext",
+              "Quot.sound",
+              "Classical.choice"
+            ],
+            "solution_module": "Solution.EndStatement",
+            "theorem_names": [
+              "ThreeSumApsp.endStatement_theorem_19",
+              "ThreeSumApsp.endStatement_theorem_22_3SUM",
+              "ThreeSumApsp.endStatement_theorem_22_MinPlus",
+              "ThreeSumApsp.endStatement_theorem_22_APSP",
+              "ThreeSumApsp.endStatement_corollary_39_zeroWeight"
+            ]
+          },
+          "module_objects": [
+            {
+              "bytes": 4800,
+              "git_blob": "3ee6cf51b449cfd69a3e2b64afd1e25bd5effde6",
+              "mode": "100644",
+              "path": "3sum-apsp/Challenge/EndStatement.lean",
+              "sha256": "fb32fda43f4392e1d79709c7b2cb58d43fdaa581afb9e29e80fa06af2b0622ca"
+            },
+            {
+              "bytes": 359,
+              "git_blob": "e646ac130bf1330ad8635b8e4d1e19af17188e7f",
+              "mode": "100644",
+              "path": "3sum-apsp/Solution/EndStatement.lean",
+              "sha256": "54e10b4482574549748dec353d6a18c746947421954ab99a832dfc2ac1a447de"
+            }
+          ],
+          "path": "3sum-apsp/comparator-endstatement.json",
+          "sha256": "8f7fb88c5f613b96303804c611ac4968d677204ecd8d8f68d154c631673474e0"
+        },
+        {
+          "blob": "d182d669abe54e916e2de753f753d83f30f47d40",
+          "config": {
+            "challenge_module": "Challenge.PaperStatements",
+            "definition_names": [],
+            "enable_nanoda": true,
+            "permitted_axioms": [
+              "propext",
+              "Quot.sound",
+              "Classical.choice"
+            ],
+            "solution_module": "Solution.PaperStatements",
+            "theorem_names": [
+              "PaperStatements.eq_1",
+              "PaperStatements.lemma_6",
+              "PaperStatements.figure_3",
+              "PaperStatements.lemma_7",
+              "PaperStatements.lemma_8",
+              "PaperStatements.figure_4",
+              "PaperStatements.lemma_9",
+              "PaperStatements.lemma_10",
+              "PaperStatements.sec2_card_contributing_of_order",
+              "PaperStatements.sec2_card_outStr_of_leaf",
+              "PaperStatements.eq_5_ratio",
+              "PaperStatements.eq_5_bound",
+              "PaperStatements.eq_5",
+              "PaperStatements.figure_6",
+              "PaperStatements.lemma_11",
+              "PaperStatements.eq_6",
+              "PaperStatements.theorem_17_hashing_sum_sq_le",
+              "PaperStatements.theorem_17_write_cost",
+              "PaperStatements.theorem_17_scanOrder_exists",
+              "PaperStatements.theorem_17",
+              "PaperStatements.remark_18_block",
+              "PaperStatements.remark_20_balance",
+              "PaperStatements.remark_20_brute_force",
+              "PaperStatements.theorem_21b_repeated_squaring",
+              "PaperStatements.theorem_21b_entries_bounded",
+              "PaperStatements.theorem_21b_log_factors",
+              "PaperStatements.theorem_21b_negative_to_exact",
+              "PaperStatements.theorem_21a_convolution_to_exact",
+              "PaperStatements.theorem_21a_compose",
+              "PaperStatements.theorem_21a_threeSum_to_convolution",
+              "PaperStatements.theorem_21a_threeSum_to_exact",
+              "PaperStatements.lemma_27",
+              "PaperStatements.lemma_28_leaves",
+              "PaperStatements.lemma_28_unique",
+              "PaperStatements.lemma_28",
+              "PaperStatements.lemma_28_counts",
+              "PaperStatements.lemma_28_boxes",
+              "PaperStatements.figure_10_counts",
+              "PaperStatements.figure_10_rows",
+              "PaperStatements.figure_10_Vof",
+              "PaperStatements.lemma_29_count",
+              "PaperStatements.lemma_29_values",
+              "PaperStatements.lemma_29_split",
+              "PaperStatements.sec4_rho_lt_one",
+              "PaperStatements.eq_7_ratio",
+              "PaperStatements.eq_7",
+              "PaperStatements.eq_10_corollary_26",
+              "PaperStatements.eq_10",
+              "PaperStatements.eq_11_iff",
+              "PaperStatements.corollary_31_gamma_pos",
+              "PaperStatements.sec4_Rc_strictAntiOn",
+              "PaperStatements.sec4_Rc_zero_tendsto",
+              "PaperStatements.sec4_epsStar_numeric",
+              "PaperStatements.sec4_Rc_lt_epsStar",
+              "PaperStatements.corollary_32_saving",
+              "PaperStatements.table_2_query_valid",
+              "PaperStatements.table_2_ninth_valid",
+              "PaperStatements.table_2_density_valid",
+              "PaperStatements.table_2_c40",
+              "PaperStatements.table_2_c21",
+              "PaperStatements.table_2_c19",
+              "PaperStatements.table_2_c15",
+              "PaperStatements.table_2_c12",
+              "PaperStatements.table_2_c10_5",
+              "PaperStatements.table_2_larger_c",
+              "PaperStatements.table_1_section_2_column",
+              "PaperStatements.corollary_26_W",
+              "PaperStatements.theorem_34_blocks",
+              "PaperStatements.theorem_34_entries",
+              "PaperStatements.theorem_34_total",
+              "PaperStatements.theorem_34_absorb",
+              "PaperStatements.lemma_36a_exact_triangle",
+              "PaperStatements.lemma_36a_min_plus_below",
+              "PaperStatements.lemma_36a_min_plus_successor",
+              "PaperStatements.lemma_36a_min_plus_blocks",
+              "PaperStatements.lemma_36a_count",
+              "PaperStatements.lemma_36a_valid",
+              "PaperStatements.lemma_36a_colors",
+              "PaperStatements.lemma_36a_pairs",
+              "PaperStatements.lemma_36a_subtractions",
+              "PaperStatements.lemma_36b_count",
+              "PaperStatements.lemma_36b_lists",
+              "PaperStatements.lemma_36b_subtractions",
+              "PaperStatements.lemma_37_order_exists",
+              "PaperStatements.lemma_37_index_exists",
+              "PaperStatements.lemma_37",
+              "PaperStatements.lemma_37_enumerated",
+              "PaperStatements.corollary_38_bound",
+              "PaperStatements.corollary_38_correct",
+              "PaperStatements.theorem_35_d",
+              "PaperStatements.theorem_35_counting_call",
+              "PaperStatements.theorem_35_forming_lists",
+              "PaperStatements.theorem_35_min_plus_total",
+              "PaperStatements.theorem_35_further_time",
+              "PaperStatements.theorem_35_three_sum_count",
+              "PaperStatements.theorem_35_three_sum_total",
+              "PaperStatements.theorem_35_one_run",
+              "PaperStatements.theorem_35_restarts",
+              "PaperStatements.agreement_exactTriangle",
+              "PaperStatements.agreement_minPlusProduct",
+              "PaperStatements.agreement_apsp_noNegativeCycle",
+              "PaperStatements.agreement_apsp_output",
+              "PaperStatements.agreement_rowByRow",
+              "PaperStatements.agreement_cliqueWeight",
+              "PaperStatements.agreement_solves",
+              "PaperStatements.agreement_bigO",
+              "PaperStatements.agreement_solvedInTime",
+              "ThreeSumApsp.wordRam_theorem_5",
+              "ThreeSumApsp.wordRam_corollary_15",
+              "ThreeSumApsp.wordRam_corollary_16",
+              "ThreeSumApsp.wordRam_theorem_19",
+              "ThreeSumApsp.wordRam_theorem_22_first",
+              "ThreeSumApsp.wordRam_theorem_22_second",
+              "ThreeSumApsp.wordRam_theorem_22_threeSum",
+              "ThreeSumApsp.wordRam_theorem_24",
+              "ThreeSumApsp.wordRam_theorem_25",
+              "ThreeSumApsp.wordRam_corollary_26",
+              "ThreeSumApsp.wordRam_corollary_26_wanted",
+              "ThreeSumApsp.wordRam_theorem_30",
+              "ThreeSumApsp.wordRam_theorem_30_wanted",
+              "ThreeSumApsp.wordRam_corollary_31",
+              "ThreeSumApsp.wordRam_corollary_32",
+              "ThreeSumApsp.wordRam_corollary_39_zero",
+              "ThreeSumApsp.wordRam_corollary_39_min_max",
+              "ThreeSumApsp.wordRam_corollary_40_times",
+              "ThreeSumApsp.wordRam_corollary_40_general_times",
+              "ThreeSumApsp.wordRam_corollary_40_fail",
+              "ThreeSumApsp.wordRam_theorem_1",
+              "ThreeSumApsp.wordRam_theorem_2",
+              "ThreeSumApsp.wordRam_theorem_2_graphs",
+              "ThreeSumApsp.wordRam_theorem_3",
+              "ThreeSumApsp.wordRam_theorem_4"
+            ]
+          },
+          "module_objects": [
+            {
+              "bytes": 10705,
+              "git_blob": "91806cc30e5904cc5f72bdd9559f85d231014029",
+              "mode": "100644",
+              "path": "3sum-apsp/Challenge/PaperStatements.lean",
+              "sha256": "22c1e361783db3a0c7d1b51f7c003b8b0fde8e537859c01aa4df7ec98ffef00f"
+            },
+            {
+              "bytes": 380,
+              "git_blob": "ff3e57c56e065f0e32df50e4d71405ab1e9676f5",
+              "mode": "100644",
+              "path": "3sum-apsp/Solution/PaperStatements.lean",
+              "sha256": "711857855aa9c9ad31752ae49dcfa78dfb77771f7693ab3d114fd686b6fc5b39"
+            }
+          ],
+          "path": "3sum-apsp/comparator-paperstatements.json",
+          "sha256": "243ec2526765598505ab263693e345434f610588b4f3cfe04d4cc1cc9e5afb9e"
+        }
+      ],
+      "formalization_yaml_objects": [],
+      "lean_files": 434,
+      "manifest_object": {
+        "bytes": 3126,
+        "git_blob": "278733a7ecc1563b8ceb70e62df049d43c6a83c6",
+        "mode": "100644",
+        "path": "3sum-apsp/lake-manifest.json",
+        "sha256": "484af05025301c3920dfeb644f6dbb7f02b05f596bf48831c9324e383694db25"
+      },
+      "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "notice_object": {
+        "bytes": 1508,
+        "git_blob": "0a0dbf49888306f7d732790bbbf2ca2e75c37e6b",
+        "mode": "100644",
+        "path": "3sum-apsp/NOTICE",
+        "sha256": "2846dfa30857645d26e98aea9a6cbff423630e495a720a6edffe3d88bb706948"
+      },
+      "pdf_objects": [],
+      "project": "3sum-apsp",
+      "provider_status": "PROVIDER_REPORTED_MACHINE_CHECKED_NOT_GCL_REPLAYED",
+      "readme_object": {
+        "bytes": 23700,
+        "git_blob": "577dd1bcddc310471920a4c51205a975628cb7be",
+        "mode": "100644",
+        "path": "3sum-apsp/README.md",
+        "sha256": "9fe93a17e28685323af873a64cc083fc9ea88cd333ee6d772842734929cc08ef"
+      },
+      "source_files": 456,
+      "toolchain": "leanprover/lean4:v4.33.1",
+      "toolchain_object": {
+        "bytes": 25,
+        "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473",
+        "mode": "100644",
+        "path": "3sum-apsp/lean-toolchain",
+        "sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+      }
+    },
+    {
+      "comparators": [
+        {
+          "blob": "85f16dc55e511335729e668917308b375f0f6036",
+          "config": {
+            "challenge_module": "Challenge",
+            "definition_names": [],
+            "enable_nanoda": true,
+            "permitted_axioms": [
+              "propext",
+              "Quot.sound",
+              "Classical.choice"
+            ],
+            "solution_module": "Solution",
+            "theorem_names": [
+              "MainResults.ethIsFalse",
+              "MainResults.mainTheorem"
+            ]
+          },
+          "module_objects": [
+            {
+              "bytes": 1938,
+              "git_blob": "6297ab1398884550253bdd1475704729d02ce89b",
+              "mode": "100644",
+              "path": "eth/Challenge.lean",
+              "sha256": "63f54edafad0b4d1a4184c6279dc2fea4d8b3a6ef39fa04ab7fa72e86bfbb39e"
+            },
+            {
+              "bytes": 3171,
+              "git_blob": "176892178e49792ae41368c13bb4973bae035b29",
+              "mode": "100644",
+              "path": "eth/Solution.lean",
+              "sha256": "27d304798a6ec294db7fdeee301227b70d72044cb31c85615901a8d728b0b98f"
+            }
+          ],
+          "path": "eth/comparator.json",
+          "sha256": "757e5537ccf47d1946521b0b5fb91a230cdcfd8933dc9ab047710709c15ffa7e"
+        }
+      ],
+      "formalization_yaml_objects": [],
+      "lean_files": 1052,
+      "manifest_object": {
+        "bytes": 3150,
+        "git_blob": "296fefa9ac614013ab29708d71c1ae5dcbc39765",
+        "mode": "100644",
+        "path": "eth/lake-manifest.json",
+        "sha256": "cb1a77f35eaedde6b3c4aeb4a81b108c27a59f2ef54b3ed957883241513a905e"
+      },
+      "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "notice_object": {
+        "bytes": 924,
+        "git_blob": "e8566e13158182ca02087a5430b640093e5c6c4a",
+        "mode": "100644",
+        "path": "eth/NOTICE",
+        "sha256": "5dc7b1516f2efe701c0917fd0b10ee89fc4d41f50a8b3576af0a6333cefb5b93"
+      },
+      "pdf_objects": [
+        {
+          "bytes": 900337,
+          "git_blob": "77f4a8f043f65cecf0ee8e4024bf026aff1066e8",
+          "mode": "100644",
+          "path": "eth/paper.pdf",
+          "sha256": "7af518b09342c967ea371c74b8989806684c5d02aabe5763ca08554aff5025a0"
+        }
+      ],
+      "project": "eth",
+      "provider_status": "PROVIDER_REPORTED_MACHINE_CHECKED_NOT_GCL_REPLAYED",
+      "readme_object": {
+        "bytes": 3696,
+        "git_blob": "0b3dcf4a858ff802b3275fc5999ffb134c74de60",
+        "mode": "100644",
+        "path": "eth/README.md",
+        "sha256": "844e0dd78593f728e6a6a1f52b7b3d1e162020c1746ac1f4b3c4e5f2ff7f494e"
+      },
+      "source_files": 1062,
+      "toolchain": "leanprover/lean4:v4.33.1",
+      "toolchain_object": {
+        "bytes": 25,
+        "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473",
+        "mode": "100644",
+        "path": "eth/lean-toolchain",
+        "sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+      }
+    },
+    {
+      "comparators": [
+        {
+          "blob": "11c8db195f18b126c76c25bda955706ffbe35a0f",
+          "config": {
+            "challenge_module": "Challenge",
+            "definition_names": [],
+            "enable_nanoda": true,
+            "permitted_axioms": [
+              "propext",
+              "Quot.sound",
+              "Classical.choice"
+            ],
+            "solution_module": "Solution",
+            "theorem_names": [
+              "Solution.mainTheorem",
+              "Solution.mainTheoremApprox",
+              "Solution.separation",
+              "Solution.separationClosure",
+              "Solution.permanent_over_real"
+            ]
+          },
+          "module_objects": [
+            {
+              "bytes": 859,
+              "git_blob": "4bdf5196eb3660e259f858954f2d4e6c89ce1adb",
+              "mode": "100644",
+              "path": "vp-vnp/Challenge.lean",
+              "sha256": "808337bc2f4bc2a60d3a1971c9caa1da11ce22bcd7ad5da94a663387a9540912"
+            },
+            {
+              "bytes": 2170,
+              "git_blob": "f3244ce6578809af47489210bd270af0e0aef400",
+              "mode": "100644",
+              "path": "vp-vnp/Solution.lean",
+              "sha256": "97bdfbf83eb1f84b9791d0c525a324c5bf1cbbda5e253efb0b536022eadb4c85"
+            }
+          ],
+          "path": "vp-vnp/comparator.json",
+          "sha256": "e52c3c8a04ee33f7583ab9dd583a322bea5668841e2226c30f963078b6b3eceb"
+        }
+      ],
+      "formalization_yaml_objects": [],
+      "lean_files": 324,
+      "manifest_object": {
+        "bytes": 3157,
+        "git_blob": "0972de51415ea79451b6403decd6dc76ddc2b89f",
+        "mode": "100644",
+        "path": "vp-vnp/lake-manifest.json",
+        "sha256": "e802752382ed2eddb4ed3b430caea1ebe13f9973225b349c234bb3cb289cb9a5"
+      },
+      "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "notice_object": {
+        "bytes": 920,
+        "git_blob": "19f7fc0dd9ecc46f2de6c35ec26c94b9816ffdda",
+        "mode": "100644",
+        "path": "vp-vnp/NOTICE",
+        "sha256": "42b2fe65085baead3d52c97df1d951f82b3d6d7e14e2ac42692b37f31b236fd2"
+      },
+      "pdf_objects": [
+        {
+          "bytes": 1023554,
+          "git_blob": "5f7608fd559424700bd870430f68e6cd08c0a564",
+          "mode": "100644",
+          "path": "vp-vnp/paper.pdf",
+          "sha256": "882f5eefb1e067cc8c99ddfe660c10d1d67f9fcee7b69364bd0bab06c0c1f97c"
+        }
+      ],
+      "project": "vp-vnp",
+      "provider_status": "PROVIDER_REPORTED_MACHINE_CHECKED_NOT_GCL_REPLAYED",
+      "readme_object": {
+        "bytes": 1799,
+        "git_blob": "20bb96a82948c9e04ebba09a7b3ee46929cbda8b",
+        "mode": "100644",
+        "path": "vp-vnp/README.md",
+        "sha256": "25ae4c61e91fa1e04cedeecf2ea41a3d5c134d56462d5aa959534d5248c7965a"
+      },
+      "source_files": 333,
+      "toolchain": "leanprover/lean4:v4.33.1",
+      "toolchain_object": {
+        "bytes": 25,
+        "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473",
+        "mode": "100644",
+        "path": "vp-vnp/lean-toolchain",
+        "sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+      }
+    },
+    {
+      "comparators": [
+        {
+          "blob": "5ee1278682c984857bd24f376e71abd94d95120d",
+          "config": {
+            "challenge_module": "Challenge.Machine",
+            "enable_nanoda": true,
+            "permitted_axioms": [
+              "propext",
+              "Quot.sound",
+              "Classical.choice"
+            ],
+            "solution_module": "Solution.Machine",
+            "theorem_names": [
+              "Crypto.Complexity.turing_simulates_machine",
+              "Crypto.Complexity.turing_simulates_machine_time",
+              "Crypto.Complexity.polyTimeStr_iff",
+              "Crypto.Complexity.polySpaceStr_iff",
+              "Crypto.Complexity.polyComputable_iff",
+              "Crypto.Complexity.polyComputable_iff_withoutCoin",
+              "Crypto.Complexity.mem_P_iff_polyTimeStr",
+              "Crypto.Complexity.P_eq",
+              "Crypto.Complexity.BPP_eq",
+              "Crypto.Complexity.mem_PSPACE_iff_polySpaceStr",
+              "Crypto.Complexity.PSPACE_eq",
+              "Crypto.Complexity.mem_BQP_iff",
+              "Crypto.Complexity.BQP_eq",
+              "Crypto.Complexity.machine_eq_standard",
+              "Crypto.Complexity.startsWithOne_mem_P",
+              "Crypto.Complexity.polyTime_eq_two_thirds",
+              "Crypto.Complexity.solvedBy_amplified",
+              "Crypto.Complexity.P_subset_BPP",
+              "Crypto.Complexity.BPP_subset_BQP",
+              "Crypto.Complexity.polyTime_subset_polySpace",
+              "Crypto.Complexity.P_subset_PSPACE",
+              "Crypto.Complexity.polyTime_subset_onAllAnswers",
+              "Crypto.Complexity.PolyTime.onAllAnswers_subset_onTrueAnswers",
+              "Crypto.Complexity.polySpace_subset_onAllAnswers",
+              "Crypto.Complexity.PolySpace.onAllAnswers_subset_onTrueAnswers",
+              "Crypto.Complexity.relative_P",
+              "Crypto.Complexity.relative_BPP",
+              "Crypto.Complexity.relative_BQP",
+              "Crypto.Complexity.relative_PSPACE",
+              "Crypto.Complexity.mem_PSPACE_of_runs",
+              "Crypto.Complexity.iUnion_P_P",
+              "Crypto.Complexity.iUnion_BPP_BPP",
+              "Crypto.Complexity.iUnion_BQP_BQP",
+              "Crypto.Complexity.iUnion_PSPACE_PSPACE",
+              "Crypto.Complexity.iUnion_BQP_P",
+              "Crypto.Complexity.PolyTime.compl_mem_onTrueAnswers",
+              "Crypto.Complexity.PolyTime.compl_mem_onAllAnswers",
+              "Crypto.Complexity.compl_mem_P",
+              "Crypto.Complexity.compl_mem_BPP",
+              "Crypto.Complexity.compl_mem_BQP",
+              "Crypto.Complexity.exists_spelled",
+              "Crypto.Complexity.one_call_decides",
+              "Crypto.Complexity.mem_polyTime_onAllAnswers",
+              "Crypto.Complexity.mem_polySpace_onAllAnswers",
+              "Crypto.Complexity.coherent_call_decides",
+              "Crypto.Complexity.QCirc.sum_outProb",
+              "Crypto.Complexity.TM2.Uniform.size_le",
+              "Crypto.Complexity.circuits_simulate_machine",
+              "Crypto.Complexity.circuits_sample_machine",
+              "Crypto.Complexity.promiseBQP_iff",
+              "Crypto.Prog.space_le_cost",
+              "Crypto.Complexity.depth_le_cost_mul",
+              "Crypto.Complexity.depth_eq_zero_of_classical",
+              "Crypto.Complexity.qubitsWithin_zero_of_classical",
+              "Crypto.Complexity.gate_mem_unitaryGroup",
+              "Crypto.Complexity.weight_nonneg_sum_le_one",
+              "Crypto.Complexity.callCost_le_cost",
+              "Crypto.Complexity.sum_weight_eq_one",
+              "Crypto.Complexity.qubitsWithin_space",
+              "Crypto.Complexity.uses_time_for_all",
+              "Crypto.Complexity.haltsOrAsks_of_call",
+              "Crypto.Complexity.never_calls_loop",
+              "Crypto.Complexity.exists_hostProgram_without_coin"
+            ]
+          },
+          "module_objects": [
+            {
+              "bytes": 17680,
+              "git_blob": "d404a718c6cf487340eae8f8bf3794e0a7e87816",
+              "mode": "100644",
+              "path": "lattices/Challenge/Machine.lean",
+              "sha256": "4fe72231fade040c2d0c1f085db92e881972d096d4dafe8daf74e61b9ed541e0"
+            },
+            {
+              "bytes": 335,
+              "git_blob": "4c32ebd2687f5e7fd88ada68e62fab585c25d85e",
+              "mode": "100644",
+              "path": "lattices/Solution/Machine.lean",
+              "sha256": "35e06b1484f40137ba19e3368980e9fb4d73d6f47ea9faa02fe5411adc770699"
+            }
+          ],
+          "path": "lattices/comparator-machine.json",
+          "sha256": "d13ce5a45db46fa4da993a58c5298cd945e3bb14a9a2235bfaf41baa44a3ec52"
+        },
+        {
+          "blob": "9dce179bbc558e46881f4f00a9396131d0f0ce73",
+          "config": {
+            "challenge_module": "Challenge.Paper1",
+            "enable_nanoda": true,
+            "permitted_axioms": [
+              "propext",
+              "Quot.sound",
+              "Classical.choice"
+            ],
+            "solution_module": "Solution.Paper1",
+            "theorem_names": [
+              "QL.P01.theorem_1_1",
+              "QL.P01.theorem_1_4a",
+              "QL.P01.theorem_1_4b",
+              "QL.P01.theorem_1_4c",
+              "QL.P01.theorem_1_4d",
+              "QL.P01.corollary_1_5",
+              "QL.P01.remark_1_6b",
+              "QL.P01.theorem_A",
+              "QL.P01.gaussianOraclesExist",
+              "QL.P01.corollary_9_9",
+              "QL.P01.corollary_24_8",
+              "QL.P01.corollary_24_9",
+              "QL.P01.theorem_Ba",
+              "QL.P01.theorem_Bb",
+              "QL.P01.theorem_Bc",
+              "QL.P01.theorem_Bd",
+              "QL.P01.theorem_9_1",
+              "QL.P01.theorem_C",
+              "QL.P01.theorem_C_invertible",
+              "QL.P01.theorem_Da",
+              "QL.P01.theorem_Db",
+              "QL.P01.theorem_D_NTRU",
+              "QL.P01.abstract_smallRanks",
+              "QL.P01.abstract_allNoiseRates",
+              "QL.P01.abstract_densestSubmodule",
+              "QL.P01.abstract_moduleLWE",
+              "QL.P01.abstract_moduleSIS",
+              "QL.P01.theorem_10_1",
+              "QL.P01.corollary_11_4c",
+              "QL.P01.exists_filtrationOracle",
+              "QL.P01.statement_listDecoding",
+              "QL.P01.corollary_12_2",
+              "QL.P01.proposition_13_5a",
+              "QL.P01.proposition_13_5b",
+              "QL.P01.theorem_14_1",
+              "QL.P01.theorem_25_1a",
+              "QL.P01.theorem_25_1b",
+              "QL.P01.corollary_15_14",
+              "QL.P01.remark_24_10a",
+              "QL.P01.corollary_25_17",
+              "QL.P01.theorem_26_1a",
+              "QL.P01.theorem_26_1b",
+              "QL.P01.elementaryGatesExist",
+              "QL.P01.theorem_26_3",
+              "QL.P01.abstract_ideals",
+              "QL.P01.proposition_30_5",
+              "QL.P01.proposition_30_6",
+              "QL.P01.theorem_31_1",
+              "QL.P01.theorem_31_2a",
+              "QL.P01.theorem_31_2b",
+              "QL.P01.theorem_31_4",
+              "QL.P01.theorem_31_5",
+              "QL.P01.abstract_moduleIsometries",
+              "QL.P01.corollary_39_8",
+              "QL.P01.theorem_31_7a",
+              "QL.P01.theorem_31_7b",
+              "QL.P01.theorem_31_7c",
+              "QL.P01.barnesWallLatticesExist",
+              "QL.P01.abstract_barnesWall",
+              "QL.P01.theorem_38_3a",
+              "QL.P01.theorem_38_3b",
+              "QL.P01.theorem_38_3c",
+              "QL.P01.theorem_38_3d",
+              "QL.P01.corollary_38_4",
+              "QL.P01.theorem_38_5",
+              "QL.P01.abstract_lowerBoundsFail",
+              "QL.P01.statement_smallerBounds",
+              "QL.P01.theorem_40_3a",
+              "QL.P01.theorem_40_3b",
+              "QL.P01.theorem_40_3c",
+              "QL.P01.proposition_42_1",
+              "QL.P01.corollary_42_4",
+              "QL.P01.corollary_42_6a",
+              "QL.Minimal.rotation",
+              "QL.Minimal.unitVectorsFromGram",
+              "QL.Minimal.moduleSIS_exists",
+              "QL.Minimal.ModuleLWEGeneral.allRanks",
+              "QL.Minimal.moduleLWE_exists",
+              "QL.Minimal.MLDSALike.keyRecoveryInFamilies",
+              "QL.Minimal.MLKEMLike.keyRecoveryInFamilies",
+              "QL.Minimal.MLKEMLike.messageRecoveryInFamilies",
+              "QL.P01.proposition_2_1",
+              "QL.P01.proposition_2_3",
+              "QL.P01.theorem_3_5",
+              "QL.P01.proposition_3_8",
+              "QL.P01.theorem_4_11",
+              "QL.P01.theorem_5_2",
+              "QL.P01.proposition_6_3",
+              "QL.P01.proposition_7_3",
+              "QL.P01.proposition_7_4",
+              "QL.P01.proposition_7_5",
+              "QL.P01.section_1_4_iterativeStep",
+              "QL.P01.statement_countedQubits",
+              "QL.P01.theorem_10_1_detailed",
+              "QL.P01.theorem_10_7",
+              "QL.P01.corollary_10_8",
+              "QL.P01.equation_11_1",
+              "QL.P01.proposition_11_11",
+              "QL.P01.proposition_12_7",
+              "QL.P01.corollary_9_9_detailed",
+              "QL.P01.corollary_24_8_detailed",
+              "QL.P01.corollary_9_11",
+              "QL.P01.theorem_11_14",
+              "QL.P01.corollary_11_15",
+              "QL.P01.corollary_11_17",
+              "QL.P01.theorem_Ba_detailed",
+              "QL.P01.corollary_12_2_detailed",
+              "QL.P01.theorem_C_detailed",
+              "QL.P01.remark_9_2_inequalities",
+              "QL.P01.remark_9_2_probability",
+              "QL.P01.corollary_12_10",
+              "QL.P01.lemma_12_13",
+              "QL.P01.statement_parameterFamilies",
+              "QL.P01.statement_parameterSets",
+              "QL.P01.statement_familiesBeyondNormalForm",
+              "QL.P01.corollary_13_2a",
+              "QL.P01.corollary_13_2b",
+              "QL.P01.proposition_13_5a_detailed",
+              "QL.P01.corollary_13_6",
+              "QL.P01.corollary_13_6c",
+              "QL.P01.corollary_13_8",
+              "QL.P01.theorem_Db_detailed",
+              "QL.P01.theorem_D_NTRU_detailed",
+              "QL.P01.abstract_moduleSIS_detailed",
+              "QL.P01.statement_afterEveryHistory",
+              "QL.P01.corollary_10_8_terms",
+              "QL.P01.statement_flagSpace",
+              "QL.P01.theorem_15_12",
+              "QL.P01.proposition_16_6",
+              "QL.P01.theorem_17_16",
+              "QL.P01.theorem_20_16",
+              "QL.P01.theorem_21_2a",
+              "QL.P01.theorem_21_2b",
+              "QL.P01.theorem_21_2c",
+              "QL.P01.proposition_21_14",
+              "QL.P01.theorem_22_4",
+              "QL.P01.proposition_23_5",
+              "QL.P01.theorem_24_5",
+              "QL.P01.remark_24_10b",
+              "QL.P01.theorem_25_1a_detailed",
+              "QL.P01.statement_after_26_1",
+              "QL.P01.theorem_26_1b_detailed",
+              "QL.P01.theorem_38_3c_detailed",
+              "QL.P01.remark_26_4",
+              "QL.P01.abstract_ideals_detailed",
+              "QL.P01.remark_26_4_fields",
+              "QL.P01.remark_26_4b",
+              "QL.P01.remark_26_4d",
+              "QL.P01.remark_26_4_samples",
+              "QL.P01.remark_26_4_widths",
+              "QL.P01.abstract_moduleIsometries_detailed",
+              "QL.P01.abstract_barnesWall_detailed",
+              "QL.P01.abstract_conjecturesImplyBounds",
+              "QL.P01.statement_searchBoundFails",
+              "QL.P01.statement_distinguishingBoundFails",
+              "QL.P01.statement_randomCodes",
+              "QL.P01.statement_invariantsAreGenus",
+              "QL.P01.statement_leastScale",
+              "QL.P01.theorem_32_16",
+              "QL.P01.theorem_32_16_applications",
+              "QL.P01.theorem_33_2",
+              "QL.P01.theorem_33_7",
+              "QL.P01.lemma_A_1",
+              "QL.P01.theorem_34_3",
+              "QL.P01.proposition_35_3",
+              "QL.P01.proposition_35_3_automorphisms",
+              "QL.P01.theorem_36_3",
+              "QL.P01.corollary_36_5",
+              "QL.P01.theorem_37_13",
+              "QL.P01.theorem_37_13_applications",
+              "QL.P01.theorem_37_14",
+              "QL.P01.proposition_38_1a",
+              "QL.P01.proposition_38_1b",
+              "QL.P01.proposition_38_2a",
+              "QL.P01.proposition_38_2b",
+              "QL.P01.proposition_38_2c",
+              "QL.P01.proposition_39_3",
+              "QL.P01.theorem_39_6",
+              "QL.P01.theorem_41_3a",
+              "QL.P01.theorem_41_3b",
+              "QL.P01.corollary_41_6",
+              "QL.P01.remark_42_2",
+              "QL.P01.corollary_42_6b",
+              "QL.Minimal.IntegralLattice.unitVectors",
+              "QL.Minimal.IntegralLattice.summands"
+            ]
+          },
+          "module_objects": [
+            {
+              "bytes": 35938,
+              "git_blob": "e70fe3a40e16101e82cbac5ae4cd7d7886e99271",
+              "mode": "100644",
+              "path": "lattices/Challenge/Paper1.lean",
+              "sha256": "8721154260b4327419482a9bdf924b6c2c267355e1e2dd28b53a660f75838f43"
+            },
+            {
+              "bytes": 1612,
+              "git_blob": "5c564ab66ffd9a3bf1cf1c3b569d078c88f8a29a",
+              "mode": "100644",
+              "path": "lattices/Solution/Paper1.lean",
+              "sha256": "f10ddc147895600032eb3b7be43829eefe8798fb286e2d3c80af2ecadcef39f9"
+            }
+          ],
+          "path": "lattices/comparator-paper1.json",
+          "sha256": "72b845a02476e67f2e80c8adc7a3f55c6d952b5393da983097406d3cc795bdc3"
+        },
+        {
+          "blob": "cd30e7b326150e0af45ad17acec3e4726191bc6a",
+          "config": {
+            "challenge_module": "Challenge.Papers2to4",
+            "enable_nanoda": true,
+            "permitted_axioms": [
+              "propext",
+              "Quot.sound",
+              "Classical.choice"
+            ],
+            "solution_module": "Solution.Papers2to4",
+            "theorem_names": [
+              "QL.P02.theorem_A",
+              "QL.P02.abstract_SIS",
+              "QL.P02.theorem_B",
+              "QL.P02.abstract_random_lattices",
+              "QL.P02.theorem_C",
+              "QL.P02.abstract_LWE",
+              "QL.P02.corollary_18_2",
+              "QL.P02.abstract_GapSVP",
+              "QL.P02.statement_minimaFiltrationSolves",
+              "QL.P02.corollary_9_1ab",
+              "QL.P02.corollary_9_1c",
+              "QL.P02.corollary_9_1_parameters",
+              "QL.P02.theorem_10_2",
+              "QL.P02.theorem_11_1",
+              "QL.P02.corollary_11_2",
+              "QL.P02.corollary_11_2_parameters",
+              "QL.P02.proposition_13_5",
+              "QL.P02.corollary_16_4",
+              "QL.P02.corollary_16_6",
+              "QL.P02.theorem_17_2",
+              "QL.P02.corollary_17_5",
+              "QL.P02.theorem_18_1",
+              "QL.P02.proposition_23_1a",
+              "QL.standardGatesExist",
+              "QL.P02.remark_3_11",
+              "QL.P02.theorem_A_detailed",
+              "QL.P02.abstract_SIS_detailed",
+              "QL.P02.remark_A",
+              "QL.P02.remark_8_6",
+              "QL.P02.corollary_9_1ab_detailed",
+              "QL.P02.corollary_9_1c_detailed",
+              "QL.P02.theorem_10_2_detailed",
+              "QL.P02.theorem_11_1_detailed",
+              "QL.P02.corollary_11_2_detailed",
+              "QL.P02.theorem_4_5",
+              "QL.P02.corollary_4_6",
+              "QL.P02.theorem_6_6",
+              "QL.P02.theorem_8_3",
+              "QL.P02.theorem_B_detailed",
+              "QL.P02.remark_B_converse",
+              "QL.P02.theorem_B_stateful",
+              "QL.P02.abstract_random_lattices_detailed",
+              "QL.P02.corollary_16_4_detailed",
+              "QL.P02.proposition_16_1",
+              "QL.P02.corollary_16_6_detailed",
+              "QL.P02.theorem_17_2_detailed",
+              "QL.P02.corollary_17_5_stateful",
+              "QL.P02.remark_14_3",
+              "QL.P02.theorem_14_4",
+              "QL.P02.theorem_C_detailed",
+              "QL.P02.abstract_LWE_detailed",
+              "QL.P02.theorem_18_1_detailed",
+              "QL.P02.corollary_18_2_detailed",
+              "QL.P02.abstract_GapSVP_detailed",
+              "QL.P02.theorem_19_6",
+              "QL.P02.proposition_23_1_detailed",
+              "QL.P02.remark_23_2a",
+              "QL.P02.remark_23_2b",
+              "QL.P02.quantumStep",
+              "QL.P03.theorem_A",
+              "QL.P03.abstract_converse",
+              "QL.P03.abstract_Regev",
+              "QL.P03.theorem_B",
+              "QL.P03.theorem_C",
+              "QL.P03.theorem_20_1",
+              "QL.P03.corollary_18_9",
+              "QL.P03.abstract_exponents",
+              "QL.P03.theorem_5_1",
+              "QL.P03.corollary_5_2",
+              "QL.P03.corollary_12_1",
+              "QL.P03.proposition_13_1",
+              "QL.P03.proposition_16_5",
+              "QL.P03.overview_moduli",
+              "QL.P03.corollary_18_10",
+              "QL.P03.corollary_19_4",
+              "QL.P03.proposition_20_4",
+              "QL.P03.theorem_21_2",
+              "QL.P03.corollary_21_3",
+              "QL.P03.theorem_A_detailed",
+              "QL.P03.theorem_A_amplified",
+              "QL.P03.theorem_A_unknown_advantage",
+              "QL.P03.elliptical_noise",
+              "QL.P03.abstract_converse_detailed",
+              "QL.P03.theorem_5_1_detailed",
+              "QL.P03.corollary_5_2_detailed",
+              "QL.P03.abstract_Regev_detailed",
+              "QL.P03.corollary_12_1_for_SVP",
+              "QL.P03.corollary_12_1_polynomial_factors",
+              "QL.P03.remark_12_2",
+              "QL.P03.theorem_7_3",
+              "QL.P03.theorem_10_3",
+              "QL.P03.remark_10_5",
+              "QL.P03.proposition_13_1_detailed",
+              "QL.P03.proposition_13_3",
+              "QL.P03.proposition_13_2a",
+              "QL.P03.proposition_13_2b",
+              "QL.P03.theorem_B_detailed",
+              "QL.P03.theorem_B_asymptotic",
+              "QL.P03.theorem_16_3",
+              "QL.P03.proposition_16_5_detailed",
+              "QL.P03.theorem_18_6",
+              "QL.P03.corollary_18_9_detailed",
+              "QL.P03.corollary_18_10_detailed",
+              "QL.P03.theorem_C_detailed",
+              "QL.P03.corollary_19_4_detailed",
+              "QL.P03.theorem_20_1_detailed",
+              "QL.P03.proposition_20_4_detailed",
+              "QL.P03.equivalence_of_LWE_and_SIVP",
+              "QL.P03.corollary_21_3_detailed",
+              "QL.P03.abstract_exponents_detailed",
+              "QL.P03.reduction_in_the_same_rank",
+              "QL.P03.abstract_exponents_linearInGates",
+              "QL.P03.factor_cannot_be_lowered",
+              "QL.P04.theorem_1_2",
+              "QL.P04.theorem_1_3",
+              "QL.P04.corollary_1_4a",
+              "QL.P04.corollary_1_4b",
+              "QL.P04.corollary_8_3",
+              "QL.P04.abstract_polynomialModuli",
+              "QL.P04.statement_secondReduction",
+              "QL.P04.corollary_8_4",
+              "QL.P04.theorem_1_2_detailed",
+              "QL.P04.theorem_1_3_detailed",
+              "QL.P04.statement_secondReduction_detailed",
+              "QL.P04.statement_toldNumber",
+              "QL.P04.theorem_1_2_sharper",
+              "QL.P04.theorem_1_3_sharper",
+              "QL.P04.theorem_1_2_general",
+              "QL.P04.theorem_1_3_general",
+              "QL.P04.theorem_6_3",
+              "QL.P04.theorem_7_15",
+              "QL.P04.theorem_7_15_densest",
+              "QL.P04.proposition_A_1_first",
+              "QL.P04.proposition_A_1_second",
+              "QL.P04.corollary_8_4_detailed",
+              "QL.P04.corollary_1_4b_sharper",
+              "QL.P04.choicesExist"
+            ]
+          },
+          "module_objects": [
+            {
+              "bytes": 29147,
+              "git_blob": "e415785a23ca4eba656587d792448cd485cd53ae",
+              "mode": "100644",
+              "path": "lattices/Challenge/Papers2to4.lean",
+              "sha256": "e1eee61a0af2d8a3025125b515baafa55dd5fbaf650c92a7b69811c5fb90aa20"
+            },
+            {
+              "bytes": 696,
+              "git_blob": "94b04f1be6d8e11bd2c7b6399c20071b80be6693",
+              "mode": "100644",
+              "path": "lattices/Solution/Papers2to4.lean",
+              "sha256": "ff8f2aa7a01990638b9a3c91a00b328da125e166bac607d22fc4ae34240f538c"
+            }
+          ],
+          "path": "lattices/comparator-papers2to4.json",
+          "sha256": "449cc26a1dafdfa7374d172ca0d5154297bafac151ae291ba38f697f536a7948"
+        }
+      ],
+      "formalization_yaml_objects": [],
+      "lean_files": 4328,
+      "manifest_object": {
+        "bytes": 3225,
+        "git_blob": "56ec1cf0d7c72d045126f3511ffd596753fbd48f",
+        "mode": "100644",
+        "path": "lattices/lake-manifest.json",
+        "sha256": "a9c12287a08807b42df70546b5c11ac151baa2f8c9cc2d0f419789e92e978d6c"
+      },
+      "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "notice_object": {
+        "bytes": 959,
+        "git_blob": "480e8a2d830770bb464359b2b58efd0e75d8bbe5",
+        "mode": "100644",
+        "path": "lattices/NOTICE",
+        "sha256": "2bd18a2c1d8b792d1e8ef234b4ae9f2c17f0aabae35a3679c6183504b707541d"
+      },
+      "pdf_objects": [
+        {
+          "bytes": 2777948,
+          "git_blob": "7923d429bb02cff07f82cf4959090bba23b36d74",
+          "mode": "100644",
+          "path": "lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+          "sha256": "7b71950d47bea41760b3e32908c7f90f470074d2d8e289c5daec01c139559b22"
+        },
+        {
+          "bytes": 1478704,
+          "git_blob": "e86bf6f4ca15f0d7c3c07bf111646c84ce0369de",
+          "mode": "100644",
+          "path": "lattices/papers/02-search-svp-to-sis-and-lwe.pdf",
+          "sha256": "98374475fc7853a167716b524bef3ac093ca60a5c93b27e9af8b3974aaa78eb3"
+        },
+        {
+          "bytes": 1319089,
+          "git_blob": "81e9d28618d1c7a41ad5442069b03683900423b2",
+          "mode": "100644",
+          "path": "lattices/papers/03-converse-of-the-dual-attack.pdf",
+          "sha256": "e298dbf0ffcf6e514ae50ce96c83328e39e51865a25ec0fcac770d8b5367f29d"
+        },
+        {
+          "bytes": 811702,
+          "git_blob": "f4fe10b85aef851b373f65ca3b8654ce8b7f9b26",
+          "mode": "100644",
+          "path": "lattices/papers/04-pke-from-gapsvp-classical.pdf",
+          "sha256": "a3722f255c79b4c4e604e0e5ec00971e133239b9bf83c14ed4bf6beb1bb38968"
+        }
+      ],
+      "project": "lattices",
+      "provider_status": "MANUAL_ONLY_NOT_SUBMITTED_TO_PALOMAR",
+      "readme_object": {
+        "bytes": 7102,
+        "git_blob": "e8eb3a60e7bb4a1e71517d966edc070c2b7daf72",
+        "mode": "100644",
+        "path": "lattices/README.md",
+        "sha256": "646a341e253ee4ec388eaa2ea25fc81d8c5284d1838b74d12b96c40da096f4bf"
+      },
+      "source_files": 4349,
+      "toolchain": "leanprover/lean4:v4.34.1",
+      "toolchain_object": {
+        "bytes": 25,
+        "git_blob": "ba8ebf2dbaf6a668cd2a0e086186d6d569b69ff5",
+        "mode": "100644",
+        "path": "lattices/lean-toolchain",
+        "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+      }
+    },
+    {
+      "comparators": [
+        {
+          "blob": "347e0786bdd12b186aa0f5acefb1edc818a3b855",
+          "config": {
+            "challenge_module": "Challenge",
+            "definition_names": [],
+            "enable_nanoda": true,
+            "permitted_axioms": [
+              "propext",
+              "Quot.sound",
+              "Classical.choice"
+            ],
+            "solution_module": "Solution",
+            "theorem_names": [
+              "Solution.onL2",
+              "Solution.not_ISP",
+              "Solution.hilbert_space_form"
+            ]
+          },
+          "module_objects": [
+            {
+              "bytes": 591,
+              "git_blob": "ba59b1407a4c4bebec4d4e04c0ea063959c1f068",
+              "mode": "100644",
+              "path": "isp-hilbert-spaces/Challenge.lean",
+              "sha256": "33d9e8ed15a5efa325147a9e8e42d66c3a18e37467851bf54d25232b8bcfb4fb"
+            },
+            {
+              "bytes": 951,
+              "git_blob": "ddca7686324814d3a1959b1a1388ef683fea42fd",
+              "mode": "100644",
+              "path": "isp-hilbert-spaces/Solution.lean",
+              "sha256": "b8e734951c9376337f3f45f4f8915156eaaa0abd9423c7206e52a2574f367674"
+            }
+          ],
+          "path": "isp-hilbert-spaces/comparator.json",
+          "sha256": "369d377bfb592c68c87fdddfa9c09d0da902618c3b048446528774f578ced62b"
+        }
+      ],
+      "formalization_yaml_objects": [],
+      "lean_files": 16,
+      "manifest_object": {
+        "bytes": 3136,
+        "git_blob": "b5e93c903160bff2798e6ae63bed8ec47f0469df",
+        "mode": "100644",
+        "path": "isp-hilbert-spaces/lake-manifest.json",
+        "sha256": "9cffea8c003e66317e360bd26f2ed0dda226720079bac20469fb4be3255031aa"
+      },
+      "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "notice_object": {
+        "bytes": 3436,
+        "git_blob": "be6b05df96782b0f689935a4711e137e168dbbd4",
+        "mode": "100644",
+        "path": "isp-hilbert-spaces/NOTICE",
+        "sha256": "331d6c7101387041162f4860054790e32d8968c679fbedaaa4e7f655debd68ad"
+      },
+      "pdf_objects": [
+        {
+          "bytes": 411332,
+          "git_blob": "116efa0415965f21bc85cb44aac4c4c189aafd74",
+          "mode": "100644",
+          "path": "isp-hilbert-spaces/paper.pdf",
+          "sha256": "57bb73fb883701080af9beae9872bea6fed070ccf6ca69501d5713c4f51e0b5f"
+        }
+      ],
+      "project": "isp-hilbert-spaces",
+      "provider_status": "PROVIDER_REPORTED_MACHINE_CHECKED_NOT_GCL_REPLAYED",
+      "readme_object": {
+        "bytes": 5955,
+        "git_blob": "471d1819e34e3f618c354a8e97b75da693e6e86b",
+        "mode": "100644",
+        "path": "isp-hilbert-spaces/README.md",
+        "sha256": "1a16b9dbc77494ffd82272ee3e8b3e42f162a0c86c074621e099fbd103b9cbbd"
+      },
+      "source_files": 27,
+      "toolchain": "leanprover/lean4:v4.34.1",
+      "toolchain_object": {
+        "bytes": 25,
+        "git_blob": "ba8ebf2dbaf6a668cd2a0e086186d6d569b69ff5",
+        "mode": "100644",
+        "path": "isp-hilbert-spaces/lean-toolchain",
+        "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+      }
+    }
+  ],
+  "readme": {
+    "bytes": 5335,
+    "git_blob": "21c51be7e9ba369f673b7c296974a3b1c3870602",
+    "mode": "100644",
+    "path": "README.md",
+    "sha256": "29e410c1f9336fed0e59042bd02d1aaedcd8386a34b73bc89d1734ddc1a91ab7"
+  },
+  "repository": "https://github.com/anthropics/formal-math",
+  "revision_date": "2026-12-02T18:16:55Z",
+  "schema": "GCL-ANT26-SOURCE-LOCK/1",
+  "source_cache": "/home/jim/gcl-evidence/ANT26/formal-math.git",
+  "tree": "2855a2c756dd3a374c3056cd2355fe550c1045d7"
+}
