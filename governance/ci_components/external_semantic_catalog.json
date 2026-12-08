@@ -11,11 +11,13 @@
       "catalog/build_openai_math_provider.py",
       "catalog/build_semantic_catalog.py",
       "catalog/manifest.json",
-      "governance/external_sources.json"
+      "governance/external_sources.json",
+      "tests/test_method_corpus.py"
     ],
     "prefixes": [
       "catalog/providers/",
-      "catalog/entries/"
+      "catalog/entries/",
+      "catalog/methods/"
     ],
     "test_prefixes": []
   },

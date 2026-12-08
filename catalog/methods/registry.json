@@ -1,0 +1,24 @@
+{
+  "schema":"GCL-METHOD-CONTRACTS/1",
+  "claim_boundary":"ANALYTICAL_CANDIDATES_ONLY__CONDITIONAL_APPLICATION__NO_PROMOTION_OR_CERTIFICATION",
+  "sources":[
+    {"id":"COGENTIC-CROSSWALK","repository":"grandchallenge/MATHFORGE","commit":"ad1df181943f423c9b64c1cdc0c2a4c559269452","path":"sources/COGENTIC-26/METHOD_AND_ARITHMETIC_CROSSWALK.md","blob":"edc19160198448aac749749982e97aa2740a9394","role":"source-derived context, not proof of method contracts"},
+    {"id":"SCC-SYZYGY","repository":"grandchallenge/MATHSOLVE","commit":"ba8f4e6b587ab1ca4f01f0b63037d77ef09476f9","path":"research/SCC-001/SYZYGY_TRANSPORT.md","blob":"fb6e30d8fa733ebcc532bd5574cfa35ba829d63b","role":"GCL candidate mathematical context"}
+  ],
+  "predicates":{
+    "finite_kl_model":["problem"],"supported_target":["problem"],
+    "joint_reference_lift_admissible":["problem"],"exact_kl_descent":["problem"],
+    "finite_nested_reference_model":["problem"],"stage_lifts_jointly_admissible":["problem"],
+    "composite_lift_admissible":["problem"],"nested_descent_problem":["problem"],
+    "exact_nested_kl_descent":["problem"],"monotone_rank_only_bound":["bound"],
+    "universally_sound_and_lower_bound":["bound"],"balanced_boolean_split":["bound"],
+    "rank_only_ceiling_linear":["bound"],"target_sensitive_gate_law":["bound"],
+    "separate_constraint_feasibility":["problem"],"spectator_invariant":["bound"]
+  },
+  "methods":[
+    {"id":"M-KL-DESCENT","status":"ANALYTICAL_CANDIDATE","sources":["COGENTIC-CROSSWALK"],"conclusion":["exact_kl_descent","?P"],"premises":[["finite_kl_model","?P"],["supported_target","?P"],["joint_reference_lift_admissible","?P"]],"transformation":"Project probability law; lift with reference conditional laws.","preserved":"Minimum relative entropy on supported fibers with admissible lift.","lost":"Conditional degrees of freedom; constrained lifts may fail.","descent":"KL chain rule and zero iff identical; README M-KL-DESCENT.","failure":"Separate feasibility does not ensure joint lift; open fibers can approach infimum without attainment.","cost":"Finite table lift linear in number of cells given pushforward; not an arbitrary optimization algorithm."},
+    {"id":"M-KL-COMPOSE","status":"ANALYTICAL_CANDIDATE","sources":["COGENTIC-CROSSWALK"],"conclusion":["composite_lift_admissible","?P"],"premises":[["finite_nested_reference_model","?P"],["stage_lifts_jointly_admissible","?P"]],"transformation":"Compose reference conditional lifts through nested statistics.","preserved":"Composite lifted distribution exactly.","lost":"Untracked conditional restrictions.","descent":"Cancellation of intermediate reference masses; README M-KL-COMPOSE.","failure":"Stage compatibility must concern the same lifted law.","cost":"Two finite linear table traversals."},
+    {"id":"M-KL-NESTED","status":"ANALYTICAL_CANDIDATE","sources":["COGENTIC-CROSSWALK"],"conclusion":["exact_nested_kl_descent","?P"],"premises":[["nested_descent_problem","?P"],["finite_kl_model","?P"],["supported_target","?P"],["composite_lift_admissible","?P"]],"transformation":"Apply M-KL-DESCENT to composite map.","preserved":"Exact coarse KL optimum.","lost":"Non-descending observables.","descent":"M-KL-COMPOSE plus M-KL-DESCENT.","failure":"Missing composite admissibility blocks transfer.","cost":"No general solver complexity claim."},
+    {"id":"M-RANK-NOGO","status":"ANALYTICAL_CANDIDATE","sources":["COGENTIC-CROSSWALK","SCC-SYZYGY"],"conclusion":["rank_only_ceiling_linear","?B"],"premises":[["monotone_rank_only_bound","?B"],["universally_sound_and_lower_bound","?B"],["balanced_boolean_split","?B"]],"transformation":"Compare with cheap maximal-rank extremizer.","preserved":"Universal soundness and monotonicity force ceiling.","lost":"All non-rank target structure.","descent":"Character orthogonality and n-gate inner product; README M-RANK-NOGO.","failure":"Does not constrain richer/nonmonotone invariants.","cost":"Symbolic general proof; finite replay only regression."}
+  ]
+}

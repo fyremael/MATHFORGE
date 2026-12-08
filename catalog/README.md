@@ -97,3 +97,7 @@ python catalog/build_semantic_catalog.py verify
 ```
 
 Every catalog shard is deterministic JSON Lines. Provider manifests bind its byte length, SHA-256 digest, count, and first and last stable catalog identifiers.
+
+## Mathematical method contracts
+
+See [bounded method corpus](methods/README.md) for source-bound mathematical transformations, descent, failure witnesses, compositional contracts and executable conditional obligation queries. It is a candidate layer, not an assurance upgrade or a downstream promotion.
