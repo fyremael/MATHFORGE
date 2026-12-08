@@ -101,3 +101,7 @@ Every catalog shard is deterministic JSON Lines. Provider manifests bind its byt
 ## Mathematical method contracts
 
 See [bounded method corpus](methods/README.md) for source-bound mathematical transformations, descent, failure witnesses, compositional contracts and executable conditional obligation queries. It is a candidate layer, not an assurance upgrade or a downstream promotion.
+
+### COGENTIC collection
+
+Ten source-locked manuscript families, six recent and four earlier, with both exact edition identities retained. Five-provider catalogue: 18,572 heterogeneous records. COGENTIC method extraction is distinct from theorem adjudication; no comparative cohort activation. Build with `python catalog/build_cogentic_provider.py build`.

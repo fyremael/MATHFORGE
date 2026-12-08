@@ -195,6 +195,54 @@
         "Lattices is manual-only and not submitted to Palomar at this revision."
       ],
       "claim_boundary": "Source-locked comparator target metadata only; no Programme status, mathematical proof, semantic equivalence, novelty, campaign authority or certification."
+    },
+    {
+      "provider_id": "COGENTIC-26",
+      "legacy_source_ids": [],
+      "source_class": "mathematical_corpus",
+      "upstream": {
+        "locator": "google-research/google-research",
+        "url": "https://github.com/google-research/google-research"
+      },
+      "admitted_snapshot": {
+        "snapshot_id": "COGENTIC-3F540F42",
+        "revision": "3f540f420bfae7e6ce48365a68d0ae003feb2f87",
+        "manifest_path": "catalog/providers/COGENTIC-3F540F42.json"
+      },
+      "observatory": {
+        "observed_revision": "3f540f420bfae7e6ce48365a68d0ae003feb2f87",
+        "observed_at": "2026-12-08T12:00:00Z",
+        "admission_state": "ADMITTED_CURRENT"
+      },
+      "adapter": {
+        "path": "catalog/build_cogentic_provider.py",
+        "version": "1.0.0",
+        "replay_command": "python catalog/build_cogentic_provider.py build"
+      },
+      "refresh_policy": {
+        "observation_schedule": "weekly",
+        "admission_schedule": "monthly",
+        "event_triggers": [
+          "corrected_misformalization",
+          "licensing_change",
+          "campaign_change",
+          "security_concern"
+        ],
+        "automatic_admission": false
+      },
+      "licensing": {
+        "software": "Apache-2.0 collection default",
+        "content": "Six new papers CC BY 4.0 per source intake; earlier rights unadjudicated",
+        "third_party": "Metadata only; no proof or paper body redistribution",
+        "disposition": "metadata_only"
+      },
+      "visibility": "public_metadata_only",
+      "reliability_limitations": [
+        "No Lean formalizations available in pinned collection.",
+        "Two editions and ten families; not twenty independent results.",
+        "Comparative cohort remains dormant."
+      ],
+      "claim_boundary": "Source family metadata only; no theorem equivalence, proof status, campaign authority, novelty or certification."
     }
   ],
   "authority_boundary": "This MATHFORGE registry is the canonical provider and admitted-snapshot authority. Observation never changes admitted identity. Catalog assurance is provenance and review metadata only; it cannot create a MATHSOLVE result, mutate the MATH-CORE Claim Ledger, or issue a MATHCERT certificate."
