@@ -1,16 +1,18 @@
 import importlib.util
 import json
+import sys
 import unittest
 from fractions import Fraction as Q
 from pathlib import Path
 
 path=Path(__file__).resolve().parents[1]/"catalog/methods/query.py"
+sys.path.insert(0,str(path.parent))
 spec=importlib.util.spec_from_file_location("method_query",path)
 q=importlib.util.module_from_spec(spec);spec.loader.exec_module(q)
 
 class MethodCorpusTests(unittest.TestCase):
     def test_registry_and_example(self):
-        self.assertEqual(len(q.registry()["methods"]),4)
+        self.assertEqual(len(q.registry()["methods"]),5)
         x=q.examples()
         self.assertEqual(x["nested_transfer"]["lift"],["3/16","3/16","3/8","1/4"])
         r=x["nested_transfer"]["query"]["routes"][0]
