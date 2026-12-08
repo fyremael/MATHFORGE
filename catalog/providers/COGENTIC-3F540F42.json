@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0.0",
+  "snapshot_id": "COGENTIC-3F540F42",
+  "provider_id": "COGENTIC-26",
+  "revision": "3f540f420bfae7e6ce48365a68d0ae003feb2f87",
+  "admitted_at": "2026-12-08T12:00:00Z",
+  "admission_basis": {
+    "revision_kind": "exact_commit",
+    "benchmark_tag": null,
+    "tag_exception_reason": "Immutable source collection, not benchmark release."
+  },
+  "source_objects": [
+    {
+      "locator": "sources/COGENTIC-26/SOURCE_LOCK.json",
+      "sha256": "309084bbd09ed02ecb45f5491c9bd179ae7e44937a35ec0f3f45d7d9e19e2d08"
+    },
+    {
+      "locator": "sources/COGENTIC-26/REVISION_DELTA.json",
+      "sha256": "9f4c09ff63c12e4108513b3b6d3f74562a624a98dc554f793bd234f26574d7e2"
+    }
+  ],
+  "inventory_count": 10,
+  "catalog_shards": [
+    {
+      "path": "catalog/entries/cogentic-00000.jsonl",
+      "entry_count": 10,
+      "byte_length": 22095,
+      "sha256": "a91c413a95981115719b97af59b8022de5e72f5ccb7e6862f161afb9993c3a8e",
+      "first_catalog_id": "GCL-CAT-COG-4176B8051D87F34128A75B30E4759A57C960481D86C60195E9BAD2BBCDC72133",
+      "last_catalog_id": "GCL-CAT-COG-DB769485EE92FB53252807DB1324B989A23B795A4496EA6008796E56B52FDCDE"
+    }
+  ],
+  "replay": {
+    "adapter": "catalog/build_cogentic_provider.py",
+    "adapter_version": "1.0.0",
+    "command": "python catalog/build_cogentic_provider.py build",
+    "environment": [
+      "Python >=3.11; protected source lock and delta"
+    ],
+    "deterministic": true
+  },
+  "claim_boundary": "Manuscript family metadata only; no theorem equivalence, proof replay, novelty, campaign activation or certification."
+}

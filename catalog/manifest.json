@@ -1,15 +1,16 @@
 {
   "schema_version": "2.0.0",
-  "catalog_release_id": "GCL-CATALOG-FOUR-PROVIDER-001",
-  "generated_at": "2026-12-07T12:37:01Z",
+  "catalog_release_id": "GCL-CATALOG-FIVE-PROVIDER-001",
+  "generated_at": "2026-12-08T12:00:00Z",
   "provider_snapshots": [
     "RM-AMPHORA-001-F22D0F28",
     "FC-GDM-85F86371",
     "OAI-MATH-1581D4CB",
-    "ANT-MATH-6BB031D7"
+    "ANT-MATH-6BB031D7",
+    "COGENTIC-3F540F42"
   ],
-  "total_entries": 18562,
-  "public_entries": 18562,
+  "total_entries": 18572,
+  "public_entries": 18572,
   "assurance_vocabulary": [
     "SOURCE_LOCKED",
     "NORMALIZED_REPLAYED",

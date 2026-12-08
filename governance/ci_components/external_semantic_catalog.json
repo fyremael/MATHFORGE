@@ -12,7 +12,9 @@
       "catalog/build_semantic_catalog.py",
       "catalog/manifest.json",
       "governance/external_sources.json",
-      "tests/test_method_corpus.py"
+      "tests/test_method_corpus.py",
+      "catalog/build_cogentic_provider.py",
+      "tests/test_cogentic_catalog.py"
     ],
     "prefixes": [
       "catalog/providers/",

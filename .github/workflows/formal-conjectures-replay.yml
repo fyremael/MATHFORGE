@@ -124,6 +124,7 @@ jobs:
             --inventory replay/FC-GDM-002-FULL-INVENTORY.json
           python catalog/build_openai_math_provider.py build
           python catalog/build_anthropic_math_provider.py build
+          python catalog/build_cogentic_provider.py build
           python catalog/build_semantic_catalog.py finalize
           python catalog/build_semantic_catalog.py verify
           git diff --exit-code -- catalog governance/external_sources.json schemas
