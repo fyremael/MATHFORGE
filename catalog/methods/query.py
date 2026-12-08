@@ -126,6 +126,23 @@ def finite_case(p, mapping, nu, constraints=(), second=None):
         goal="exact_nested_kl_descent"
     return {"model":model,"lift":list(map(str,fine)),"facts":facts,"query":query([goal,key],facts)}
 
+def abelian_case(moduli,generators,target):
+    try:
+        from .abelian import certificate, verify
+    except ImportError:
+        from abelian import certificate, verify
+    model={"moduli":moduli,"generators":generators,"target":target}
+    key="group_problem:"+hashlib.sha256(json.dumps(model,sort_keys=True).encode()).hexdigest()
+    c=certificate(moduli,generators,target)
+    require(verify(moduli,generators,target,c),"certificate verification failed")
+    facts=[atom_fact("finite_abelian_coordinates",key,"explicit finite product of cyclic groups"),
+           atom_fact("exact_group_presentation",key,"integer lattice defined by the supplied presentation")]
+    if c["kind"]=="SEPARATED":
+        facts.append(atom_fact("annihilating_separating_character",key,"verified rational character annihilates every relation and generator, separates target"))
+    else:
+        facts.append({"atom":["annihilating_separating_character",key],"kind":"NEGATED_ASSUMPTION","evidence":"verified integer membership certificate excludes separating character"})
+    return {"model":model,"certificate":c,"facts":facts,"query":query(["subgroup_nonmembership",key],facts)}
+
 def examples():
     p=["1/8","1/8","1/4","1/2"]
     yes=finite_case(p,[0,0,1,2],["3/4","1/4"],[(0,"3/16")],second=[0,0,1])
@@ -138,9 +155,11 @@ def examples():
 
 if __name__=="__main__":
     p=argparse.ArgumentParser();g=p.add_mutually_exclusive_group(required=True)
-    g.add_argument("--examples",action="store_true");g.add_argument("--request",type=Path);g.add_argument("--finite-request",type=Path)
+    g.add_argument("--examples",action="store_true");g.add_argument("--request",type=Path);g.add_argument("--finite-request",type=Path);g.add_argument("--abelian-request",type=Path)
     a=p.parse_args()
     if a.examples:out=examples()
+    elif a.abelian_request:
+        v=json.loads(a.abelian_request.read_text());out=abelian_case(v["moduli"],v["generators"],v["target"])
     elif a.finite_request:
         v=json.loads(a.finite_request.read_text());out=finite_case(v["p"],v["mapping"],v["nu"],v.get("constraints",[]),v.get("second"))
     else:
