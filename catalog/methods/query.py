@@ -155,9 +155,15 @@ def examples():
 
 if __name__=="__main__":
     p=argparse.ArgumentParser();g=p.add_mutually_exclusive_group(required=True)
-    g.add_argument("--examples",action="store_true");g.add_argument("--request",type=Path);g.add_argument("--finite-request",type=Path);g.add_argument("--abelian-request",type=Path)
+    g.add_argument("--examples",action="store_true");g.add_argument("--request",type=Path);g.add_argument("--finite-request",type=Path);g.add_argument("--abelian-request",type=Path);g.add_argument("--recognize-request",type=Path)
     a=p.parse_args()
     if a.examples:out=examples()
+    elif a.recognize_request:
+        try:
+            from .recognize import analyze
+        except ImportError:
+            from recognize import analyze
+        out=analyze(json.loads(a.recognize_request.read_text()))
     elif a.abelian_request:
         v=json.loads(a.abelian_request.read_text());out=abelian_case(v["moduli"],v["generators"],v["target"])
     elif a.finite_request:
