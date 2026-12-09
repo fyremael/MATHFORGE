@@ -1,0 +1,77 @@
+{
+  "archive_sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc",
+  "members": [
+    {
+      "path": "lean/src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/APerTw.lean",
+      "sha256": "dfb4cb5771746446525133fecef22628a83929053134578cda051311a564488b"
+    },
+    {
+      "path": "lean/src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/AllRows.lean",
+      "sha256": "95de62a65a769c64286f59ad9aa1be0c7150d6937b0609f3cbdea32c684224e5"
+    },
+    {
+      "path": "lean/src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/CountsIrreducibilityConstants.lean",
+      "sha256": "831f134c03b0082ed2788ce798f9c1a0bd3d0a3259f26b6de60741082d7725cb"
+    },
+    {
+      "path": "lean/src/Formalism/HermitianCurvature/StatementPB.lean",
+      "sha256": "22e96a8474db7c38c732fc52bf0e55e3c8fcceabcb2d838e62ba92c13af9edf0"
+    },
+    {
+      "path": "lean/src/Formalism/LocalToGlobal/SiegelLatticeTheory/ClosedVolumeStatements/FullExistsTiedHolds.lean",
+      "sha256": "25051ae32a57f19c2a6918a4110a01ddc5b8ee18c5878bdb06254f722652ad1f"
+    },
+    {
+      "path": "lean/src/Formalism/LocalToGlobal/SiegelLatticeTheory/CokernelGLCounts/RankPointCounts/FixedDecomposition.lean",
+      "sha256": "85d370d95377510c60248b203462649a2ee698bb08039b799ab945ab144e3771"
+    },
+    {
+      "path": "lean/src/Formalism/LocalToGlobal/SiegelLatticeTheory/CokernelGLCounts/RankPointCounts/KappaOffDiagonal.lean",
+      "sha256": "8f73e15ed1a64850d3105ec3154bd3e30664fb90516e3bd92e7a478232f87e9f"
+    },
+    {
+      "path": "lean/src/Formalism/LocalToGlobal/SiegelLatticeTheory/CokernelGLCounts/RankPointCounts/LoopsCut.lean",
+      "sha256": "14ef79772fbac7ab4defa8ba4c7aa8af8799e165f50bb9df4c79da5b2067004d"
+    },
+    {
+      "path": "lean/src/Formalism/LocalToGlobal/SiegelLatticeTheory/CokernelGLCounts/RankPointCounts/SchurNFCOf.lean",
+      "sha256": "16de380dca786d7879497ece8057722ae72e41d111f5a092f8dc18977124a911"
+    },
+    {
+      "path": "lean/src/Formalism/LocalToGlobal/SiegelLatticeTheory/CokernelGLCounts/RowsConc.lean",
+      "sha256": "ed9392ae90d95db8906cea922ecd8e44f2089ed791af535fd0b426db63d2a6b2"
+    },
+    {
+      "path": "lean/src/Formalism/LocalToGlobal/SiegelLatticeTheory/CokernelGLCounts/RowsOther.lean",
+      "sha256": "30367207f92eb43e243e8a7070d59407e555a94170bc776a917c9ba825ae9997"
+    },
+    {
+      "path": "lean/src/Formalism/LocalToGlobal/SiegelLatticeTheory/FlagStabilizerTensors/CountT.lean",
+      "sha256": "fc9384ffe6c28be9a2c83cf9f3059202bab8c4246f2c60321c4769867c0529d1"
+    },
+    {
+      "path": "lean/src/Formalism/LocalToGlobal/SiegelLatticeTheory/FlagStabilizerTensors/LinkSFinal.lean",
+      "sha256": "1d9b550b4c69ff52e4f5149892c79f15abf9284c111d709254098b0e5cc548ae"
+    },
+    {
+      "path": "lean/src/Formalism/LocalToGlobal/SiegelLatticeTheory/FlagStabilizerTensors/LoopTieOf.lean",
+      "sha256": "4798d8c43bfe9b85e6e3438b8579971a42f0ab56578f5123e750ad795f827b35"
+    },
+    {
+      "path": "lean/src/Formalism/LocalToGlobal/SiegelLatticeTheory/FlagStabilizerTensors/RootLatticeThresholds/SubMemOfIndQ.lean",
+      "sha256": "8451d94a489fec95c61852c5b2626944b03b5bb3d4e63325c8dc87f77106e34f"
+    },
+    {
+      "path": "lean/src/Formalism/LocalToGlobal/SiegelLatticeTheory/FlagStabilizerTensors/ThmSOwn.lean",
+      "sha256": "76dd5b176372d9854a279814f2beff6600db32b20c25b43cc8b41a8705d331d3"
+    },
+    {
+      "path": "lean/src/Formalism/LocalToGlobal/SiegelLatticeTheory/FlagStabilizerTensors/ThmSOwnL.lean",
+      "sha256": "3f38c02e745fc4064305f6f4e232770b1b3f0b04df92a3d4c67171439963213f"
+    },
+    {
+      "path": "lean/src/Formalism/SharpRestriction/CuspSpanNormBounds/BruhatCellsKronecker/FamilyPacketOfEquivalentStatement.lean",
+      "sha256": "927fb89bed21df124f7385ca54f6af59d3f12c692f343fbe8ab31c85b1465df1"
+    }
+  ]
+}
