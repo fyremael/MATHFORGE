@@ -33,6 +33,14 @@
       "path": "sources/OPENAI-MATH-2026/reviews/WP03_F003_CLASSICAL_RAY_HECKE_BRIDGE.md",
       "blob": "f00cf5bdd3849f86c6166ce3f2b82dd437d1079b",
       "role": "source-bound finite residue witness and remaining semantic limitations"
+    },
+    {
+      "id": "METHOD-V2",
+      "repository": "grandchallenge/MATHFORGE",
+      "commit": "59147f5bdf10ac2186fe5f8c8ae23d8af8addd7e",
+      "path": "catalog/methods/README.md",
+      "blob": "9b54fdc718d357b73853b741e2704022baf01304",
+      "role": "protected finite abelian quotient method antecedent; new linear, convex and topological derivations are GCL reconstructions"
     }
   ],
   "predicates": {
@@ -95,6 +103,54 @@
     ],
     "subgroup_nonmembership": [
       "group_problem"
+    ],
+    "span_nonmembership": [
+      "separation_problem"
+    ],
+    "exact_field_span_model": [
+      "separation_problem"
+    ],
+    "annihilating_functional": [
+      "separation_problem"
+    ],
+    "convex_nonmembership": [
+      "separation_problem"
+    ],
+    "exact_finite_convex_hull": [
+      "separation_problem"
+    ],
+    "strict_affine_separator": [
+      "separation_problem"
+    ],
+    "cycle_not_boundary": [
+      "separation_problem"
+    ],
+    "exact_finite_chain_model": [
+      "separation_problem"
+    ],
+    "target_is_cycle": [
+      "separation_problem"
+    ],
+    "annihilator_of_boundaries": [
+      "separation_problem"
+    ],
+    "all_branches_excluded": [
+      "separation_problem"
+    ],
+    "exact_finite_branch_cover": [
+      "separation_problem"
+    ],
+    "branchwise_annihilators": [
+      "separation_problem"
+    ],
+    "exact_zero_one_and_model": [
+      "separation_problem"
+    ],
+    "verified_degree_or_polar_obstruction": [
+      "separation_problem"
+    ],
+    "outside_affine_product_class": [
+      "separation_problem"
     ]
   },
   "methods": [
@@ -255,6 +311,146 @@
       "descent": "For L=diag(d) Z^n + span_Z H, B an integral lattice basis, x outside L iff some row of B^{-1} has nonintegral evaluation on x. Character mod Z annihilates L.",
       "failure": "A single power map can fail to separate even when x is outside H; character must annihilate all subgroup generators and all relations.",
       "cost": "Integer gcd column elimination and rational triangular solve; no enumeration of group elements. No bit-complexity bound asserted."
+    },
+    {
+      "id": "M-LINEAR-ANNIHILATOR",
+      "status": "ANALYTICAL_CANDIDATE",
+      "sources": [
+        "METHOD-V2"
+      ],
+      "conclusion": [
+        "span_nonmembership",
+        "?S"
+      ],
+      "premises": [
+        [
+          "exact_field_span_model",
+          "?S"
+        ],
+        [
+          "annihilating_functional",
+          "?S"
+        ]
+      ],
+      "transformation": "Eliminate the generator matrix with tracked row operations.",
+      "preserved": "Field-linear membership; a row annihilating generators but not target.",
+      "lost": "Integral lattice and inequality constraints are not preserved by scalar extension.",
+      "descent": "Inconsistent row of augmented system supplies a covector; verify on original columns.",
+      "failure": "Q-span cannot prove integral membership; no finite dimension claim beyond supplied model.",
+      "cost": "Finite exact elimination; no bit-complexity guarantee."
+    },
+    {
+      "id": "M-CONVEX-SEPARATION",
+      "status": "ANALYTICAL_CANDIDATE",
+      "sources": [
+        "METHOD-V2"
+      ],
+      "conclusion": [
+        "convex_nonmembership",
+        "?S"
+      ],
+      "premises": [
+        [
+          "exact_finite_convex_hull",
+          "?S"
+        ],
+        [
+          "strict_affine_separator",
+          "?S"
+        ]
+      ],
+      "transformation": "Project target onto rational finite convex hull via affinely independent supports.",
+      "preserved": "Convex weights and strict hyperplane separation.",
+      "lost": "Nonconvex restrictions and infinite sets not transported.",
+      "descent": "Nearest point p gives y=b-p; y\u00b7v<=y\u00b7p<y\u00b7b for every vertex v.",
+      "failure": "Linear span may contain an outside-hull target; support budget exhaustion is inconclusive.",
+      "cost": "Bounded support enumeration, potentially exponential."
+    },
+    {
+      "id": "M-COHOMOLOGICAL-OBSTRUCTION",
+      "status": "ANALYTICAL_CANDIDATE",
+      "sources": [
+        "METHOD-V2"
+      ],
+      "conclusion": [
+        "cycle_not_boundary",
+        "?S"
+      ],
+      "premises": [
+        [
+          "exact_finite_chain_model",
+          "?S"
+        ],
+        [
+          "target_is_cycle",
+          "?S"
+        ],
+        [
+          "annihilator_of_boundaries",
+          "?S"
+        ]
+      ],
+      "transformation": "Generate oriented boundary matrices and apply field-linear annihilation.",
+      "preserved": "Nonzero class over specified field, witnessed by a cocycle.",
+      "lost": "Integral torsion or other coefficient systems not inferred.",
+      "descent": "Functional kills im boundary and pairs nontrivially with supplied cycle; d\u00b2=0 and cycle checked.",
+      "failure": "Noncycle is separate disposition; rational vanishing need not imply integral vanishing.",
+      "cost": "Finite matrix elimination on generated faces; bounded simplicial input."
+    },
+    {
+      "id": "M-FINITE-UNION-EXCLUSION",
+      "status": "ANALYTICAL_CANDIDATE",
+      "sources": [
+        "METHOD-V2"
+      ],
+      "conclusion": [
+        "all_branches_excluded",
+        "?S"
+      ],
+      "premises": [
+        [
+          "exact_finite_branch_cover",
+          "?S"
+        ],
+        [
+          "branchwise_annihilators",
+          "?S"
+        ]
+      ],
+      "transformation": "Keep disjunction of spans, synthesize one annihilator per branch.",
+      "preserved": "Exclusion of each allowed branch and hence union; positive membership needs one branch.",
+      "lost": "No single common linear separator need exist; incomplete cover cannot imply exclusion.",
+      "descent": "Verify every reconstructed branch identity and its own annihilator, or one membership witness.",
+      "failure": "Replacing union by its total span loses distinctions; circuit coverage only for declared free affine and zero/one AND model.",
+      "cost": "Finite exact branch enumeration; no scalable general circuit lower bound."
+    },
+    {
+      "id": "M-BOOLEAN-POLAR-OBSTRUCTION",
+      "status": "ANALYTICAL_CANDIDATE",
+      "sources": [
+        "METHOD-V2",
+        "SCC-SYZYGY"
+      ],
+      "conclusion": [
+        "outside_affine_product_class",
+        "?S"
+      ],
+      "premises": [
+        [
+          "exact_zero_one_and_model",
+          "?S"
+        ],
+        [
+          "verified_degree_or_polar_obstruction",
+          "?S"
+        ]
+      ],
+      "transformation": "Extract Boolean algebraic normal form and alternating quadratic polar matrix from exact truth table.",
+      "preserved": "One-AND representability with free affine gates; constructive decomposition if polar rank at most two and degree at most two.",
+      "lost": "No inference about unrestricted circuit classes, deeper AND budgets or unprovided truth tables.",
+      "descent": "A high-degree monomial or nonzero four-index Pfaffian excludes all one-AND constructions; verify direct coefficient parity.",
+      "failure": "Single linear functional cannot exclude sum of two one-AND outputs from whole class; polar rank is nonlinear in coefficients.",
+      "cost": "M\u00f6bius transform O(n 2^n) Boolean operations; four-index checks O(n^4); bounded n<=10 explicit input."
     }
   ]
 }

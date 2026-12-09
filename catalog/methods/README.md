@@ -61,3 +61,46 @@ Use a JSON request such as:
 {"moduli":[24],"generators":[[4]],"target":[1]}
 ```
 Run `python catalog/methods/query.py --abelian-request request.json`. The result contains the exact certificate and a problem-bound conditional route; a member target blocks the nonmembership route. The arbitrary coordinate input is data, not a hand-coded family. Regression uses 1,710 exhaustive small-group queries, 150 seeded signed-coordinate queries, the exact modulus-five witness, large integer moduli and hostile certificate mutations. These are checks of the executable construction, not a replacement for its general mathematical proof.
+
+## v3: Recognizable finite separation structures
+
+The recognizer selects from a finite grammar of mathematical models, not supplied method names, domain labels or evidence assertions. The producer and verifier reconstruct the model separately; result identity is SHA256 of canonical JSON input. No arbitrary theorem interpretation, proof certification, source claim promotion or downstream adoption. Classical arguments below are GCL reconstructions prompted by the protected v2 quotient method, not novelty claims.
+
+### M-LINEAR-ANNIHILATOR
+
+For columns A and target b over Q or F2, either Ax=b or some y has y^T A=0 and y^T b nonzero. Row reduction of [A|b], tracking left multiplication by elementary invertible row matrices, supplies such a y from an inconsistent row. Otherwise assign free variables zero and recover a solution. The verifier checks original columns and target directly. Empty generator list allowed. Passing to Q does not preserve integral lattice membership (e.g. 1 in Q-span of 2 but not its Z-span).
+
+### M-COHOMOLOGICAL-OBSTRUCTION
+
+Generate all nonempty faces of supplied simplices, with increasing vertex orientation; boundary is alternating deletion. Check boundary squared zero and target chain's boundary. A noncycle is reported separately, not as a nonzero homology class. Over Q or F2 apply the linear mechanism to the upper boundary matrix and cycle. An annihilator of all upper boundaries is a cocycle, and nonzero pairing proves a nonzero homology class over that field. A membership witness gives a filling chain. Rational and mod-two results do not settle general integral torsion. This is finite simplicial homology, not arbitrary topology.
+
+### M-CONVEX-SEPARATION
+
+For a nonempty finite rational vertex set V and target b, let p be nearest to b in conv(V). Compactness gives existence, strict convexity of squared distance uniqueness. The directional condition is (b-p)·(v-p)<=0 for all v in V (and suffices by expanding squared distance). A minimal convex representation of p has positive weights on an affinely independent support: perturb along any affine dependence with coefficient sum zero until a weight vanishes, preserving p. Small perturbations in both directions along each affine difference remain feasible, so p is the orthogonal projection onto the support's affine span. Solve its rational Gram system and test nonnegative weights plus the directional condition at every vertex. Complete enumeration of supports of size <= dimension+1 therefore finds p. If p=b return weights; otherwise y=b-p and t=y·p, with y·v<=t<y·b by ||b-p||²>0. The verifier checks these exact equalities/inequalities. Degenerate supports skipped by nonsingularity check. Enumeration may be exponential; exceeding support budget yields SEARCH_BOUNDARY, not infeasibility. No infinite-dimensional or nonclosed-set transfer asserted.
+
+### M-FINITE-UNION-EXCLUSION
+
+For a finite complete cover of alternatives S_i=span(A_i), membership needs one branch witness; exclusion needs for every i a functional y_i annihilating A_i and nonzero on b. Independent verification requires exact branch coverage, not merely a count. A common annihilator need not exist: the union of two coordinate axes omits (1,1) although their sum spans the plane. Losing the disjunction loses essential structure.
+
+For a Boolean circuit with free affine gates and at most one charged AND, every reachable function has form c+w·x+(u·x)(v·x) over F2. Constants in AND inputs and repeated factors contribute only affine terms; for a fixed pair of distinct nonzero homogeneous linear inputs the reachable functions form the span of the affine basis plus their product. All outputs form a union of these spans, including the affine branch. For n=4 this gives 1+choose(15,2)=106 branches (not necessarily distinct). Generic union verification provides a small-model reference.
+
+### M-BOOLEAN-POLAR-OBSTRUCTION: compress the disjunction
+
+Use the unique squarefree algebraic normal form (ANF) f=sum_S a_S product_{i in S} x_i; a_S is the XOR of truth-table values at all subsets of S, by Boolean Mobius inversion. Zero AND implies degree <=1; one AND implies degree <=2. For quadratic coefficients define alternating matrix M with zero diagonal and M_ij=a_{i,j}. One product of linear forms u,v gives M=uv^T+vu^T, hence rank<=2. For four distinct indices i,j,k,l the Pfaffian M_ij M_kl+M_ik M_jl+M_il M_jk vanishes (expand the products; each monomial occurs twice). A nonzero Pfaffian excludes every branch at once.
+
+Conversely if degree<=2 and all these Pfaffians vanish: if M=0 the function is affine. Otherwise choose M_ij=1, set u to row i, v to row j. The Pfaffian equation implies M_kl=u_k v_l+u_l v_k for k,l outside i,j, and the equality holds for pairs touching i or j by the pivot and zero diagonal. Thus the matrix is decomposable; subtracting the product leaves an affine function (diagonal products contribute linear terms). This constructs a circuit. This is the exact one-AND criterion, not merely a necessary rank bound. For zero AND the degree criterion alone is exact.
+
+A new input f=x1*x2+x3*x4 yields four-coordinate Pfaffian 1 and needs at least two ANDs; the displayed expression provides two, so exact minimum is two in this model. It is the sum of two one-AND outputs and lies in the linear span of the entire one-AND class: no single linear functional annihilating that class can detect it. The four-index nonlinear certificate replaces 106 branchwise exclusion witnesses. It persists with unused inputs. The engine recognizes degree/polar structure directly from truth-table data, not a supplied polynomial expression; its verifier independently computes requested coefficient parities or checks the returned circuit against every table value. Mobius transform O(n 2^n), minor search O(n^4) with constant-size parity queries; input itself exponential. Implemented n<=10 and budgets 0/1 only. This is not a resource lower bound for arbitrary AND budgets or SAT.
+
+### Invocation and evidence limits
+
+Run `python catalog/methods/query.py --recognize-request request.json`, or `python catalog/methods/recognize.py request.json`. Supported model grammars (exact keys, no extra method parameter):
+
+- moduli,generators,target (finite cyclic-product coordinates; v2)
+- field,generators,target (Q/F2 linear span)
+- field,alternatives,target (finite union of spans)
+- vertices,target (rational convex hull)
+- field,simplices,dimension,chain (finite simplicial chains; chain terms have simplex and coefficient)
+- inputs,and_budget,truth_table (Boolean truth tables indexed by integer bit masks).
+
+Unsupported grammar returns NO_SUPPORTED_REPRESENTATION; invalid supplied model raises a diagnostic; convex enumeration budget returns SEARCH_BOUNDARY. No absence-of-proof inference from these boundaries. The rule registry adds five analytical candidate contracts, but generic backward queries continue to consume only explicit caller assumptions; a structured recognizer result is not itself an independently authenticated mathematical proof receipt. Method selection is grammar-bound plus exact algebraic construction, not open-ended autonomous recognition of mathematical prose. No original-to-model bridge is synthesized for an arbitrary problem. That is the next scientific objective. No new comparative experiment authorized.
