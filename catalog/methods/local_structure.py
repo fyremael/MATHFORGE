@@ -135,6 +135,27 @@ def slice_info(n,g,out,w,a,checker=False):
         require(expanded==p and 2*len(pairs)==q.rank(rows,m),"invalid slice decomposition")
     return {"fixed":a,"route":"QUADRATIC","anchor":z,"directions":basis(rows)}
 
+def same_hull(a,b):
+    da,db=a["directions"],b["directions"]
+    return (len(da)==len(db)==len(basis(da+db))
+            and len(basis(da+[a["anchor"]^b["anchor"]]))==len(da))
+
+def shift_obstructions(observed):
+    # Equal support is necessary under translation and a constant sign.
+    # Unequal affine hulls therefore suffice to rule out a selector shift.
+    witnesses={};space={0};generators=[]
+    # Preserve prior choices as a prefix of observations is extended.
+    for i,b in enumerate(observed):
+        for a in observed[:i]:
+            if not same_hull(a,b):
+                witnesses.setdefault(a["fixed"]^b["fixed"],[a["fixed"],b["fixed"]])
+        for t in sorted(witnesses):
+            if t in space:continue
+            extension={x^t for x in space}
+            if extension<=witnesses.keys():
+                generators.append(t);space|=extension
+    return [{"shift":t,"pair":witnesses[t]} for t in sorted(witnesses)],generators
+
 def certificate(m,checker=False):
     n,g,out,w,s=inputs(m);observed=[];skipped=[];directions=[];anchor=None
     for a in s:
@@ -145,9 +166,17 @@ def certificate(m,checker=False):
         if anchor is None:anchor=r["anchor"]
         directions.extend(r["directions"]);directions.append(r["anchor"]^anchor)
     d=basis(directions);rank=q.rank(d,len(w)) if checker else len(d)
+    shifts,shift_basis=shift_obstructions(observed)
+    h=len(shift_basis)
+    if checker:
+        require(q.rank(shift_basis,n)==h,"dependent shift basis")
+        span={0}
+        for t in shift_basis:span|={v^t for v in span}
+        require(span-{0}<={r["shift"] for r in shifts},"uncertified selector shift")
     return {"kind":"LOCAL_LOWER_BOUND" if observed else "SEARCH_BOUNDARY",
             "varying":w,"slices":observed,"skipped":skipped,"joint_basis":d,
-            "joint_rank":rank,"lower_and":(rank+1)//2 if observed else None,
+            "joint_rank":rank,"forbidden_shifts":shifts,"shift_basis":shift_basis,"shift_rank":h,
+            "nonlinear_dimension_lower":rank+h,"lower_and":(rank+h+1)//2 if observed else None,
             "supplied_and_count":sum(z["op"]=="and" for z in g)}
 
 def verify(m,c):

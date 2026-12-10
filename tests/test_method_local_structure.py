@@ -48,21 +48,26 @@ class LocalTests(unittest.TestCase):
         m=from_anf(2,[3]);c=self.check(dict(m,varying=[1],slices=[0,1]),1)
         self.assertEqual([s["directions"] for s in c["slices"]],[[],[]])
         self.assertEqual(c["joint_rank"],1)
+        self.assertEqual(c["shift_rank"],1)
         self.check(dict(m,varying=[1],slices=[0]),0)
 
     def test_addressed_products_automatic(self):
-        m=mux(5);c=self.check(dict(m,slice_budget=32),32)
+        m=mux(5);c=self.check(dict(m,slice_budget=32),35)
         self.assertEqual(c["varying"],list(range(5,69)))
         self.assertEqual(c["joint_rank"],64)
+        self.assertEqual(c["shift_rank"],5)
+        self.assertEqual(c["nonlinear_dimension_lower"],69)
         self.assertEqual(len(c["slices"]),32)
         self.assertTrue(all(len(s["directions"])==2 for s in c["slices"]))
-        self.check(dict(m,varying=list(range(5,69)),slices=list(range(8))),8)
+        self.check(dict(m,varying=list(range(5,69)),slices=list(range(8))),10)
 
     def test_global_expansion_boundary_local_success(self):
         m=mux(5,True)
         self.assertEqual(analyze(m)["status"],"SEARCH_BOUNDARY")
-        c=self.check(dict(m,varying=list(range(6,70)),slices=list(range(32))),32)
+        c=self.check(dict(m,varying=list(range(6,70)),slices=list(range(32))),35)
         self.assertEqual(c["joint_rank"],64)
+        self.assertEqual(c["shift_rank"],5)
+        self.assertEqual(c["nonlinear_dimension_lower"],69)
         self.assertEqual(c["skipped"],[])
 
     def test_all_three_input_functions_projection(self):
@@ -77,6 +82,7 @@ class LocalTests(unittest.TestCase):
             self.assertEqual(c["joint_rank"],rank)
             self.assertTrue(l.verify(dict(m,varying=[0,2],slices=[0,2]),c))
             self.assertLessEqual(c["lower_and"],c["supplied_and_count"])
+            self.assertLessEqual(c["nonlinear_dimension_lower"],len(l.basis(x^s[0] for x in s)))
 
     def test_quadratic_phase_against_walsh(self):
         rng=random.Random(729)
@@ -109,10 +115,18 @@ class LocalTests(unittest.TestCase):
         self.check(dict(m,varying=[2,3],slices=[0]),1)
         self.check(dict(m,slice_budget=1),1)
 
+    def test_forbidden_shifts_are_not_a_subspace(self):
+        m=mux(3)
+        c=self.check(dict(m,varying=list(range(3,19)),slices=[0,1,2,4]),5)
+        self.assertEqual(c["joint_rank"],8)
+        self.assertEqual(len(c["forbidden_shifts"]),6)
+        self.assertEqual(len(l.basis(r["shift"] for r in c["forbidden_shifts"])),3)
+        self.assertEqual(c["shift_rank"],2)
+
     def test_hostile_receipts(self):
         m=dict(mux(2),varying=list(range(2,10)),slices=[0,1,2,3])
         r=analyze(m);self.assertTrue(verify(m,r))
-        for k,v in [("joint_rank",9),("lower_and",5),("joint_basis",[]),("slices",[])]:
+        for k,v in [("joint_rank",9),("lower_and",999),("joint_basis",[]),("slices",[]),("shift_rank",99),("shift_basis",[]),("forbidden_shifts",[])]:
             bad=copy.deepcopy(r);bad["certificate"][k]=v;self.assertFalse(verify(m,bad))
         self.assertFalse(verify(dict(m,slices=[0,1]),r))
         with self.assertRaises(ValueError):analyze(dict(m,slices=[0,4]))

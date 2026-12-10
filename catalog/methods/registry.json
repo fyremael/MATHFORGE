@@ -542,11 +542,11 @@
           "?S"
         ]
       ],
-      "transformation": "Acquire exact Fourier support affine hulls of selected parallel slices by Walsh transform or sparse quadratic polar decomposition. Pool within-slice differences and between-slice anchors.",
-      "preserved": "Any global constant-derivative direction lying in common slice space annihilates the pooled frequency differences.",
+      "transformation": "Acquire exact Fourier support affine hulls of selected parallel slices by Walsh transform or sparse quadratic polar decomposition. Pool within-slice differences and between-slice anchors. Detect forbidden translations between observed slices with unequal support affine hulls; construct a subspace of forbidden nonzero selector shifts.",
+      "preserved": "Any global constant-derivative direction lying in common slice space annihilates the pooled frequency differences. The projection of global linear structures avoids the forbidden shifts.",
       "lost": "Unobserved slices and directions outside common space; lower bound only.",
-      "descent": "A k-AND circuit has a common kernel of <=2k linear forms contained in linear structures; intersect with slice space. Joint rank d implies k>=ceil(d/2).",
-      "failure": "Different slice direction spaces cannot simply be stacked; ignoring anchor differences loses dependence; zero bound is not proof of affineness.",
+      "descent": "A k-AND circuit has a common kernel of <=2k linear forms contained in linear structures; intersect with slice space. Joint rank d implies k>=ceil(d/2). A selector subspace U whose nonzero elements are forbidden adds dim U to the joint rank; the lower bound is ceil((dim D+dim U)/2).",
+      "failure": "Different slice direction spaces cannot simply be stacked; ignoring anchor differences loses dependence; zero bound is not proof of affineness. Unequal hulls imply unequal supports, but equal hulls do not prove a translation symmetry; a forbidden set need not be a subspace.",
       "cost": "At most 32 slices; small exact Walsh tables or bounded sparse normalization on large quadratic slices. No general efficient acquisition or superlinear lower bound."
     }
   ]
