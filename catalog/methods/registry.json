@@ -49,6 +49,14 @@
       "path": "catalog/methods/README.md",
       "blob": "abfe647e848780b07a6bc06b0ff4445d164bb828",
       "role": "protected one-AND polar antecedent; general quadratic argument separately recorded in issue 725 comment 7543999691"
+    },
+    {
+      "id": "METHOD-V4",
+      "repository": "grandchallenge/MATHFORGE",
+      "commit": "1b47b43f7f6d7524c4007c092eefeec7c028b7c3",
+      "path": "catalog/methods/README.md",
+      "blob": "96c6e6314db570013fea95556fc402f36dfd44ef",
+      "role": "protected quadratic representation antecedent; global dimension bound attributed to Calik, Sonmez Turan, Peralta (2020), DOI 10.1007/s12095-020-00445-z; pooled-slice derivation is separate GCL reconstruction"
     }
   ],
   "predicates": {
@@ -170,6 +178,15 @@
       "separation_problem"
     ],
     "exact_quadratic_and_minimum": [
+      "separation_problem"
+    ],
+    "exact_parallel_slice_semantics": [
+      "separation_problem"
+    ],
+    "verified_joint_frequency_affine_span": [
+      "separation_problem"
+    ],
+    "joint_slice_and_lower_bound": [
       "separation_problem"
     ]
   },
@@ -503,6 +520,34 @@
       "descent": "Any k-AND circuit restricts to affine on a coset of dimension >=n-k; isotropic dimension bound gives rank/2 lower bound; decomposition gives matching upper bound.",
       "failure": "Higher-degree target fails quadratic hypothesis; capped normalization returns search boundary, not a lower bound.",
       "cost": "Sparse monomial normalization can grow exponentially; bounded exact work; elimination on n bitmask rows, no general circuit optimization claim."
+    },
+    {
+      "id": "M-JOINT-SLICE-NONLINEAR-DIMENSION",
+      "status": "ANALYTICAL_CANDIDATE",
+      "sources": [
+        "METHOD-V4",
+        "SCC-SYZYGY"
+      ],
+      "conclusion": [
+        "joint_slice_and_lower_bound",
+        "?S"
+      ],
+      "premises": [
+        [
+          "exact_parallel_slice_semantics",
+          "?S"
+        ],
+        [
+          "verified_joint_frequency_affine_span",
+          "?S"
+        ]
+      ],
+      "transformation": "Acquire exact Fourier support affine hulls of selected parallel slices by Walsh transform or sparse quadratic polar decomposition. Pool within-slice differences and between-slice anchors. Detect forbidden translations between observed slices with unequal support affine hulls; construct a subspace of forbidden nonzero selector shifts.",
+      "preserved": "Any global constant-derivative direction lying in common slice space annihilates the pooled frequency differences. The projection of global linear structures avoids the forbidden shifts.",
+      "lost": "Unobserved slices and directions outside common space; lower bound only.",
+      "descent": "A k-AND circuit has a common kernel of <=2k linear forms contained in linear structures; intersect with slice space. Joint rank d implies k>=ceil(d/2). A selector subspace U whose nonzero elements are forbidden adds dim U to the joint rank; the lower bound is ceil((dim D+dim U)/2).",
+      "failure": "Different slice direction spaces cannot simply be stacked; ignoring anchor differences loses dependence; zero bound is not proof of affineness. Unequal hulls imply unequal supports, but equal hulls do not prove a translation symmetry; a forbidden set need not be a subspace.",
+      "cost": "At most 32 slices; small exact Walsh tables or bounded sparse normalization on large quadratic slices. No general efficient acquisition or superlinear lower bound."
     }
   ]
 }
