@@ -41,6 +41,14 @@
       "path": "catalog/methods/README.md",
       "blob": "9b54fdc718d357b73853b741e2704022baf01304",
       "role": "protected finite abelian quotient method antecedent; new linear, convex and topological derivations are GCL reconstructions"
+    },
+    {
+      "id": "METHOD-V3",
+      "repository": "grandchallenge/MATHFORGE",
+      "commit": "02a902e13a3ca3e0e41fdd0560d67bcc63dc2bd6",
+      "path": "catalog/methods/README.md",
+      "blob": "abfe647e848780b07a6bc06b0ff4445d164bb828",
+      "role": "protected one-AND polar antecedent; general quadratic argument separately recorded in issue 725 comment 7543999691"
     }
   ],
   "predicates": {
@@ -150,6 +158,18 @@
       "separation_problem"
     ],
     "outside_affine_product_class": [
+      "separation_problem"
+    ],
+    "exact_boolean_dag_semantics": [
+      "separation_problem"
+    ],
+    "quadratic_normal_form_verified": [
+      "separation_problem"
+    ],
+    "polar_rank_and_decomposition_verified": [
+      "separation_problem"
+    ],
+    "exact_quadratic_and_minimum": [
       "separation_problem"
     ]
   },
@@ -451,6 +471,38 @@
       "descent": "A high-degree monomial or nonzero four-index Pfaffian excludes all one-AND constructions; verify direct coefficient parity.",
       "failure": "Single linear functional cannot exclude sum of two one-AND outputs from whole class; polar rank is nonlinear in coefficients.",
       "cost": "M\u00f6bius transform O(n 2^n) Boolean operations; four-index checks O(n^4); bounded n<=10 explicit input."
+    },
+    {
+      "id": "M-QUADRATIC-EXACT-AND-COST",
+      "status": "ANALYTICAL_CANDIDATE",
+      "sources": [
+        "METHOD-V3",
+        "SCC-SYZYGY"
+      ],
+      "conclusion": [
+        "exact_quadratic_and_minimum",
+        "?S"
+      ],
+      "premises": [
+        [
+          "exact_boolean_dag_semantics",
+          "?S"
+        ],
+        [
+          "quadratic_normal_form_verified",
+          "?S"
+        ],
+        [
+          "polar_rank_and_decomposition_verified",
+          "?S"
+        ]
+      ],
+      "transformation": "Normalize Boolean DAG in squarefree polynomial algebra; acquire alternating polar form; symplectic elimination yields minimum-cost representation.",
+      "preserved": "Exact function on all Boolean inputs; minimum AND count for quadratic targets in unrestricted-depth circuits with free affine gates.",
+      "lost": "Original computational history is not a lower-bound witness; nonquadratic terms require another law.",
+      "descent": "Any k-AND circuit restricts to affine on a coset of dimension >=n-k; isotropic dimension bound gives rank/2 lower bound; decomposition gives matching upper bound.",
+      "failure": "Higher-degree target fails quadratic hypothesis; capped normalization returns search boundary, not a lower bound.",
+      "cost": "Sparse monomial normalization can grow exponentially; bounded exact work; elimination on n bitmask rows, no general circuit optimization claim."
     }
   ]
 }

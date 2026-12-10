@@ -12,7 +12,7 @@ q=importlib.util.module_from_spec(spec);spec.loader.exec_module(q)
 
 class MethodCorpusTests(unittest.TestCase):
     def test_registry_and_example(self):
-        self.assertEqual(len(q.registry()["methods"]),10)
+        self.assertEqual(len(q.registry()["methods"]),11)
         x=q.examples()
         self.assertEqual(x["nested_transfer"]["lift"],["3/16","3/16","3/8","1/4"])
         r=x["nested_transfer"]["query"]["routes"][0]
