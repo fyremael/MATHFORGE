@@ -1,0 +1,437 @@
+{
+  "record_type": "RH_A26_CLOSEOUT_EVIDENCE/1",
+  "state": "STAGED_NOT_PROTECTED_ADMISSION",
+  "as_of_utc": "2026-12-11T10:08:29.922391+00:00",
+  "governing_issue": "grandchallenge/MATHFORGE#577",
+  "original": {
+    "pdf": {
+      "url": "https://alpo.ge/remark.pdf",
+      "bytes": 245114,
+      "sha256": "3fc97784b71ddd44ff8aa0a177e99622a1c61b13cfa843a0989ee4a7a0cfeb8d"
+    },
+    "archive": {
+      "bytes": 239275554,
+      "sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc"
+    },
+    "parts": [
+      {
+        "url": "https://alpo.ge/lean.tar.gz.part01",
+        "bytes": 18000000,
+        "sha256": "86974b1c242ca7b6748f3299df4fc64ee0f6e06c776ac964fb64888101a3de77"
+      },
+      {
+        "url": "https://alpo.ge/lean.tar.gz.part02",
+        "bytes": 18000000,
+        "sha256": "1c2a2477354a9dfa97ff1ce54861e96ed885bd456fffbaaabc2028314a229c42"
+      },
+      {
+        "url": "https://alpo.ge/lean.tar.gz.part03",
+        "bytes": 18000000,
+        "sha256": "1465a23b1b579a881e24e5ffaf7c4c3727af28ea24741f1ec80e1d67947530a3"
+      },
+      {
+        "url": "https://alpo.ge/lean.tar.gz.part04",
+        "bytes": 18000000,
+        "sha256": "3929e327eecb4e2c5c7cae30e104e6a4a52fa6b82d28325bcda8e9da1c86893b"
+      },
+      {
+        "url": "https://alpo.ge/lean.tar.gz.part05",
+        "bytes": 18000000,
+        "sha256": "f25d7e80f7c4ad6d674aa18b323ca760f848857c8755501c149317c38a66c75d"
+      },
+      {
+        "url": "https://alpo.ge/lean.tar.gz.part06",
+        "bytes": 18000000,
+        "sha256": "a8c651a68327811b37dce3cca8eda5e0b2102fa227c0d395cbb7553e4dd69939"
+      },
+      {
+        "url": "https://alpo.ge/lean.tar.gz.part07",
+        "bytes": 18000000,
+        "sha256": "65c7e502a9b236a0f68d9e0aa6e089d4c09b9fc7a0960a149384063ccbe5e869"
+      },
+      {
+        "url": "https://alpo.ge/lean.tar.gz.part08",
+        "bytes": 18000000,
+        "sha256": "71b027ad6e4179c3a50ce72921e3fec0a2dd751ec7472ac2c644ad145a50ec7e"
+      },
+      {
+        "url": "https://alpo.ge/lean.tar.gz.part09",
+        "bytes": 18000000,
+        "sha256": "47718977ebaa8613f1647e93134479780db9320c5fa911463fd312a6257b796f"
+      },
+      {
+        "url": "https://alpo.ge/lean.tar.gz.part10",
+        "bytes": 18000000,
+        "sha256": "1d85ece78e0779cec26b0cce29c6462d9f90180e56d78120b152df101715240b"
+      },
+      {
+        "url": "https://alpo.ge/lean.tar.gz.part11",
+        "bytes": 18000000,
+        "sha256": "cf83a159d1a9540012229c376562587dd966da10cd657cbcef53acfd03232448"
+      },
+      {
+        "url": "https://alpo.ge/lean.tar.gz.part12",
+        "bytes": 18000000,
+        "sha256": "1aa5415bd2db83b2689afeeb946419303b3c4f599ae790ad74d38465f768b502"
+      },
+      {
+        "url": "https://alpo.ge/lean.tar.gz.part13",
+        "bytes": 18000000,
+        "sha256": "2de4edbce8ebdbfd0b94bc89bab518c7294209f408ec5b14a7be9e4832d9da81"
+      },
+      {
+        "url": "https://alpo.ge/lean.tar.gz.part14",
+        "bytes": 5275554,
+        "sha256": "53f8ea43a9b5dcab97b84a52f3ac2848711c844a5420a4c56418093bacb3c6f6"
+      }
+    ],
+    "acquisition_receipts": [
+      "cb3c3a0f939143d782bf1cdfd7bf1577",
+      "350e75108dda496e8438c62893959478",
+      "3fba3e86a56244c5aae25e82a96e348c"
+    ],
+    "redistribution": "NOT_AUTHORIZED; original archive license not found in inspected root; do not republish bytes"
+  },
+  "rewrite": {
+    "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+    "archive_url": "https://codeload.github.com/lsernau/grh-lean/tar.gz/72fead102f663d5c7a407964a13dc0cf9d977207",
+    "archive": {
+      "bytes": 10972158,
+      "sha256": "55b10ac94709eb3e00a3841b6c4e46c0ba6eefca9bda1f8f815f3b9630cfc3cd"
+    },
+    "license": "Apache-2.0 with NOTICE and attribution; not a grant for original archive"
+  },
+  "editions": {
+    "original": {
+      "files": {
+        "lean-toolchain": {
+          "bytes": 25,
+          "sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+        },
+        "lake-manifest.json": {
+          "bytes": 3221,
+          "sha256": "fee57ee9ed399d0a638ca955e5ad40a37a36eeb9b6dfd9f5964114fa7bbe4774"
+        },
+        "lakefile.toml": {
+          "bytes": 1619,
+          "sha256": "b831ad8cac0babb7bf713433259bdfe5163e58c90734e86d71536d4e30ddec4c"
+        },
+        "src/Main.lean": {
+          "bytes": 433,
+          "sha256": "017645ca448f2fd1f6fd5c4c2cb2c6e96e472725be13f6e180ca6e1574360939"
+        },
+        "src/Statements.lean": {
+          "bytes": 783,
+          "sha256": "79ef7ca776e42abe1f46caee13ea09bd19f1e2d0b1620d8d5d200258f33b47bf"
+        }
+      },
+      "lean_toolchain": "leanprover/lean4:v4.33.1",
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "solution_declarations": [
+        "riemannHypothesis",
+        "riemannZeta_eq_zero_re",
+        "LFunction_ne_zero_of_half_lt_re",
+        "LFunction_eq_zero_re",
+        "LFunction_eq_zero_re_of_isPrimitive"
+      ],
+      "statement_types": [
+        "RiemannHypothesis",
+        "RiemannZetaZerosOnLine",
+        "DirichletLNonvanishingRightOfHalf",
+        "DirichletLZerosOnLine",
+        "PrimitiveDirichletLZerosOnLine"
+      ]
+    },
+    "readable": {
+      "files": {
+        "lean-toolchain": {
+          "bytes": 25,
+          "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+        },
+        "lake-manifest.json": {
+          "bytes": 3220,
+          "sha256": "1390a02c1729c30db51ee0b19ea7199a129ed899ac571a48956da719573590ae"
+        },
+        "lakefile.toml": {
+          "bytes": 570,
+          "sha256": "f36c58efd8ff5e936868990c4ce23598d84dd3c2acf0cd1c64423fcd888c6010"
+        },
+        "src/Main.lean": {
+          "bytes": 1141,
+          "sha256": "40da180aea415129d3f2c2f374c6ba4606be91a199871efc84a1d19a67a17c6d"
+        },
+        "src/Statements.lean": {
+          "bytes": 783,
+          "sha256": "79ef7ca776e42abe1f46caee13ea09bd19f1e2d0b1620d8d5d200258f33b47bf"
+        },
+        "Challenge.lean": {
+          "bytes": 612,
+          "sha256": "b729a3ccbc3290cf9d9356d8dd8009ad19b5bad10bb50d5a4711ff3d5133b055"
+        },
+        "comparator.json": {
+          "bytes": 393,
+          "sha256": "af227d4d6a09bd1449d297a745a7a28d1ecd22ecf85ec62deb2825bd0f164304"
+        },
+        "LICENSE": {
+          "bytes": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        "NOTICE": {
+          "bytes": 1200,
+          "sha256": "addbc1704aa68328c99cae493118f6f18d8f3b83af8facdb9f150dce81e1a65c"
+        },
+        "scripts/PrintAxioms.lean": {
+          "bytes": 213,
+          "sha256": "9d6e2aae8260e4926914e3cd61d9117f5221f168de1fdc2c671d883abc25594f"
+        }
+      },
+      "lean_toolchain": "leanprover/lean4:v4.35.0",
+      "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "solution_declarations": [
+        "riemannHypothesis",
+        "riemannZeta_eq_zero_re",
+        "LFunction_ne_zero_of_half_lt_re",
+        "LFunction_eq_zero_re",
+        "LFunction_eq_zero_re_of_isPrimitive"
+      ],
+      "statement_types": [
+        "RiemannHypothesis",
+        "RiemannZetaZerosOnLine",
+        "DirichletLNonvanishingRightOfHalf",
+        "DirichletLZerosOnLine",
+        "PrimitiveDirichletLZerosOnLine"
+      ]
+    },
+    "compact": {
+      "files": {
+        "lean-toolchain": {
+          "bytes": 25,
+          "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+        },
+        "lake-manifest.json": {
+          "bytes": 3220,
+          "sha256": "1390a02c1729c30db51ee0b19ea7199a129ed899ac571a48956da719573590ae"
+        },
+        "lakefile.toml": {
+          "bytes": 570,
+          "sha256": "f36c58efd8ff5e936868990c4ce23598d84dd3c2acf0cd1c64423fcd888c6010"
+        },
+        "src/Main.lean": {
+          "bytes": 519,
+          "sha256": "e831c518e29e2f1bc06965cda6fed7a8ea77740915c64fdbb96639126ff1c013"
+        },
+        "src/Statements.lean": {
+          "bytes": 783,
+          "sha256": "79ef7ca776e42abe1f46caee13ea09bd19f1e2d0b1620d8d5d200258f33b47bf"
+        },
+        "Challenge.lean": {
+          "bytes": 612,
+          "sha256": "b729a3ccbc3290cf9d9356d8dd8009ad19b5bad10bb50d5a4711ff3d5133b055"
+        },
+        "comparator.json": {
+          "bytes": 393,
+          "sha256": "af227d4d6a09bd1449d297a745a7a28d1ecd22ecf85ec62deb2825bd0f164304"
+        },
+        "LICENSE": {
+          "bytes": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        "NOTICE": {
+          "bytes": 1393,
+          "sha256": "146f6416635b279d0d75ca9c74d54d43b7d96aa296a6c803463294e5d7868a67"
+        },
+        "scripts/PrintAxioms.lean": {
+          "bytes": 213,
+          "sha256": "9d6e2aae8260e4926914e3cd61d9117f5221f168de1fdc2c671d883abc25594f"
+        }
+      },
+      "lean_toolchain": "leanprover/lean4:v4.35.0",
+      "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "solution_declarations": [
+        "riemannHypothesis",
+        "riemannZeta_eq_zero_re",
+        "LFunction_ne_zero_of_half_lt_re",
+        "LFunction_eq_zero_re",
+        "LFunction_eq_zero_re_of_isPrimitive"
+      ],
+      "statement_types": [
+        "RiemannHypothesis",
+        "RiemannZetaZerosOnLine",
+        "DirichletLNonvanishingRightOfHalf",
+        "DirichletLZerosOnLine",
+        "PrimitiveDirichletLZerosOnLine"
+      ]
+    }
+  },
+  "external_evidence": {
+    "last_provider_update": "2026-11-27T17:27:00Z",
+    "files": {
+      "original-index.html": {
+        "url": "https://math.mit.edu/~drew/grh/",
+        "bytes": 34119,
+        "sha256": "c77830e01e90c059f2b7f7919a328d647720c51db886cd89e3bddfc2110d1d69"
+      },
+      "short-index.html": {
+        "url": "https://math.mit.edu/~drew/shortgrh/",
+        "bytes": 38907,
+        "sha256": "b19fb2febcf84f1cf0edfaf1981f0c13398f3affadea00f72c0c98a8c93e08d9"
+      },
+      "original-axioms.log": {
+        "url": "https://math.mit.edu/~drew/grh/audit.log",
+        "bytes": 2062,
+        "sha256": "0a1473fce6eed840011f4a76b1c51558fc6f03edd1e6bd1ee542e6c738d87a62"
+      },
+      "readable-axioms.log": {
+        "url": "https://math.mit.edu/~drew/shortgrh/readable-axioms.log",
+        "bytes": 1254,
+        "sha256": "78c2329a9d68ab0aa16fa381690525c18413a1c818536f54acbe7750bfa00d63"
+      },
+      "compact-axioms.log": {
+        "url": "https://math.mit.edu/~drew/shortgrh/compact-axioms.log",
+        "bytes": 1252,
+        "sha256": "b60d35c22c66934c0ad0b96ac7f33b08b06cd4012e119da75563c6c8d6bd1769"
+      },
+      "compact-comparator.log": {
+        "url": "https://math.mit.edu/~drew/shortgrh/compact-lake-comparator-paranoid-remote.log",
+        "bytes": 199379,
+        "sha256": "d4ec5069774b0dc38e910adfd57b3ead6f04ed7e5c704d2ddc1df6b3e0fd6cd2"
+      }
+    },
+    "scope": "MIT independently executed; not GCL replay"
+  },
+  "local_replay": {
+    "scope": "original Lemma K and joined audit theorem only; OS-local receipts not independent attestation",
+    "files": {
+      "AuditLemmaKJoined.lean": {
+        "bytes": 975,
+        "sha256": "63490e49599c3cfeef3e87544415e50d7fb926b2b2ad6bbf56cc91a8ddc9d6ab"
+      },
+      "lean-toolchain": {
+        "bytes": 25,
+        "sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+      },
+      "lake-manifest.json": {
+        "bytes": 3221,
+        "sha256": "fee57ee9ed399d0a638ca955e5ad40a37a36eeb9b6dfd9f5964114fa7bbe4774"
+      },
+      "replay.exit": {
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "lemmaK-reconciliation.exit": {
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "lemma-joined-axioms.log": {
+        "bytes": 230,
+        "sha256": "04728ea2d46c6deadf5d0211e51da9a3f70d9fe869157cb0c81be8bb84483702"
+      },
+      "lemma-target-checker.log": {
+        "bytes": 207,
+        "sha256": "9fc12356fb6e7c0df76b393d4d1ca670026c36ea38624007fb2654bfd39a469a"
+      },
+      "lemmaK-reconciliation.json": {
+        "bytes": 1034,
+        "sha256": "b8c756b6d4d3d8255d269e12685f1c6a32bca514e39ac19d59e1988e01c20ef7"
+      }
+    },
+    "reconciliation": {
+      "counts": {
+        "both": 14667,
+        "warning_associated": 13242,
+        "external_disagreement": 1
+      },
+      "unexplained": [],
+      "external_differences": [
+        "Formalism/LocalToGlobal/SiegelLatticeTheory/CokernelGLCounts/RankPointCounts/LocModel.lean"
+      ],
+      "external_manifest_sha256": {
+        "project-oleans.sha256": "375cbee2fc3fc0f5088ef2e6dc9a5ac5530924310dc62422ec65aac9dc4c1d25",
+        "sandbox-project-oleans.sha256": "51319e37e06fd80dc16cdbe3380e13967603cc36d529389f835ca48076c24859"
+      },
+      "reconciliation_sha256": "88814023fb036f1ce262440e5a951518fa24951867da418861331b2f3aa1de00",
+      "logs": {
+        "lemma-full-build.log": "94bc0623ce88231a11cde6060a570b23f9f9d18e6fd1f0783eb9c4a35258ccb8",
+        "lemma-joined-axioms.log": "04728ea2d46c6deadf5d0211e51da9a3f70d9fe869157cb0c81be8bb84483702",
+        "lemma-target-checker.log": "9fc12356fb6e7c0df76b393d4d1ca670026c36ea38624007fb2654bfd39a469a",
+        "compiler.log": "d8e076778f4e082f4b4bad7fc6dd88b57f89a7b76b4c5efdb8f426a4da10e4e0"
+      },
+      "time": "2026-12-01T12:11:54.274487+00:00"
+    }
+  },
+  "notes": {
+    "source.tgz": {
+      "bytes": 10972158,
+      "sha256": "55b10ac94709eb3e00a3841b6c4e46c0ba6eefca9bda1f8f815f3b9630cfc3cd"
+    },
+    "direct-route.md": {
+      "bytes": 2789,
+      "sha256": "f9a0733e7faa2c9ea8b75cdc60c44fef8e9c6fdcfd3bdf115de9f8a5af96e5b6"
+    },
+    "core-argument.md": {
+      "bytes": 6138,
+      "sha256": "67e2095a0de1c32ec68e426e708a0a7712bb455c8f891c99e700e9056d022ed1"
+    },
+    "core-source-sha256.txt": {
+      "bytes": 1438,
+      "sha256": "7f5a743b3cf5ed806cbbcca13d36e6e2614c7845ff89aefa0a5b58e997699ff2"
+    },
+    "height-validation.md": {
+      "bytes": 6735,
+      "sha256": "a821093e86346e11af10295a48c562da388cd90711814b041f2d478535a9c749"
+    },
+    "height-source-sha256.txt": {
+      "bytes": 1389,
+      "sha256": "d1fd843681058cc6621f9d042abe227c9fbcad960dfd30e5a4f1b5520d32fc8b"
+    },
+    "derivative-validation.md": {
+      "bytes": 8278,
+      "sha256": "c570be65f6cf9e4a11290648e4cf09df5022501458ba8e36e504caf4cbf17035"
+    },
+    "derivative-source-sha256.txt": {
+      "bytes": 1097,
+      "sha256": "25d0b50619a6965ec70a5d9506db0ccf82ec75a80a52d27f92d7abed08838433"
+    },
+    "denominator-validation.md": {
+      "bytes": 9144,
+      "sha256": "ea53000bc018e81348c3ff6fdc6d0c407c8dd384d73be80ebb3c0a27bf9887df"
+    },
+    "denominator-source-sha256.txt": {
+      "bytes": 1420,
+      "sha256": "68aff8b88b0ed29afe60b90d24e1dbe9844415a6cd704bf27afad17b9021b9ce"
+    },
+    "upper-validation.md": {
+      "bytes": 10546,
+      "sha256": "d3591de86dc0b72bee0a2771a6abcc46ba18aaba685fd710ca516c72a4168cd3"
+    },
+    "upper-source-sha256.txt": {
+      "bytes": 1548,
+      "sha256": "969c4ddf6505bf679ab96682a824dcdc3a4cdf1cadf84ddb8aa3963b3f38f0c2"
+    },
+    "orbital-validation.md": {
+      "bytes": 10382,
+      "sha256": "8421e7a52f5bc3a94639e8bdc4a595cd4bc8a42252f847bb4c7f12e64666b7fc"
+    },
+    "orbital-source-sha256.txt": {
+      "bytes": 1525,
+      "sha256": "5db26afb72c581265ae982b59fbee5f1c9c79f58532efda105135ea86336a706"
+    }
+  },
+  "protected_semantic_audit": {
+    "pr": 587,
+    "merge": "bd6c3fd2478635e5b68f258034a6a40cd55e1070",
+    "blob": "d861022a6b47b250b6b37de71e49f5b413fbfb6d",
+    "solve_interface_blob": "da4a0b9b30be28c11bc9c25323aeb53b5f065aca"
+  },
+  "tests": [
+    "Original PDF/archive expected SHA256; fourteen parts recombine exactly",
+    "All three Statements.lean byte-identical and five root declaration names/types equal",
+    "Rewrite comparator names and allowed axioms match",
+    "Five external axiom records per edition exactly standard trio",
+    "Compact external comparator successful",
+    "Scoped GCL replay exit zero and no unexplained reconciliation",
+    "All retained short-route notes and archive checksums match"
+  ],
+  "full_gcl_replay": false,
+  "certification": false
+}
