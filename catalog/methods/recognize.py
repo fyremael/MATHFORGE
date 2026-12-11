@@ -8,9 +8,9 @@ import hashlib
 import json
 from itertools import product,combinations
 try:
-    from . import separation as s, abelian, boolean, quadratic, local_structure
+    from . import separation as s, abelian, boolean, quadratic, local_structure, continuation
 except ImportError:
-    import separation as s, abelian, boolean, quadratic, local_structure
+    import separation as s, abelian, boolean, quadratic, local_structure, continuation
 
 def require(ok,msg):s.require(ok,msg)
 
@@ -98,6 +98,7 @@ def classify(m):
       ({"field","alternatives","target"},"finite_span_union"),
       ({"field","simplices","dimension","chain"},"chain_boundary"),
       ({"inputs","and_budget","truth_table"},"boolean_affine_circuit"),
+      ({"inputs","truth_table","terminal_budget"},"terminal_continuation_model"),
       ({"inputs","truth_table"},"quadratic_resource_model"),
       ({"inputs","gates","output"},"quadratic_resource_model"),
       ({"inputs","gates","output","varying","slices"},"parallel_slice_resource_model"),
@@ -130,6 +131,9 @@ def analyze(m,max_supports=20000):
         elif route=="finite_span_union":
             b,branches,f=union_model(m)
             out.update(method="M-FINITE-UNION-EXCLUSION",certificate=union_certificate(b,branches,f))
+        elif route=="terminal_continuation_model":
+            require(type(m["terminal_budget"]) is int and m["terminal_budget"]*2==m["inputs"],"saturated budget n/2 required")
+            out.update(method="M-SATURATED-TERMINAL-CONTINUATION",certificate=continuation.audit(m))
         elif route=="parallel_slice_resource_model":
             out.update(method="M-JOINT-SLICE-NONLINEAR-DIMENSION",certificate=local_structure.certificate(m))
         elif route=="quadratic_resource_model":
@@ -149,7 +153,7 @@ def verify(m,out):
     if route!=out.get("representation"):return False
     try:
         c=out["certificate"]
-        methods={"integer_quotient":"M-ABELIAN-QUOTIENT-SEPARATION","field_span":"M-LINEAR-ANNIHILATOR","convex_hull":"M-CONVEX-SEPARATION","chain_boundary":"M-COHOMOLOGICAL-OBSTRUCTION","boolean_affine_circuit":"M-BOOLEAN-POLAR-OBSTRUCTION","finite_span_union":"M-FINITE-UNION-EXCLUSION","quadratic_resource_model":"M-QUADRATIC-EXACT-AND-COST","parallel_slice_resource_model":"M-JOINT-SLICE-NONLINEAR-DIMENSION"}
+        methods={"integer_quotient":"M-ABELIAN-QUOTIENT-SEPARATION","field_span":"M-LINEAR-ANNIHILATOR","convex_hull":"M-CONVEX-SEPARATION","chain_boundary":"M-COHOMOLOGICAL-OBSTRUCTION","boolean_affine_circuit":"M-BOOLEAN-POLAR-OBSTRUCTION","finite_span_union":"M-FINITE-UNION-EXCLUSION","quadratic_resource_model":"M-QUADRATIC-EXACT-AND-COST","parallel_slice_resource_model":"M-JOINT-SLICE-NONLINEAR-DIMENSION","terminal_continuation_model":"M-SATURATED-TERMINAL-CONTINUATION"}
         if out.get("method")!=methods.get(route) or out.get("boundary")!="EXACT_FINITE_MODEL_ONLY__NO_CERTIFICATION":return False
         if out.get("status")!=("NOT_A_CYCLE" if c["kind"]=="NONCYCLE" else c["kind"]):return False
         if route=="integer_quotient":return abelian.verify(m["moduli"],m["generators"],m["target"],c)
@@ -165,6 +169,7 @@ def verify(m,out):
         if route=="boolean_affine_circuit":return boolean.verify(m,c)
         if route=="quadratic_resource_model":return quadratic.verify(m,c)
         if route=="parallel_slice_resource_model":return local_structure.verify(m,c)
+        if route=="terminal_continuation_model":return type(m["terminal_budget"]) is int and 2*m["terminal_budget"]==m["inputs"] and continuation.verify(m,c)
     except (KeyError,TypeError,ValueError,ZeroDivisionError):return False
     return False
 

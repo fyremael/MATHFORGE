@@ -57,6 +57,14 @@
       "path": "catalog/methods/README.md",
       "blob": "96c6e6314db570013fea95556fc402f36dfd44ef",
       "role": "protected quadratic representation antecedent; global dimension bound attributed to Calik, Sonmez Turan, Peralta (2020), DOI 10.1007/s12095-020-00445-z; pooled-slice derivation is separate GCL reconstruction"
+    },
+    {
+      "id": "METHOD-V5",
+      "repository": "grandchallenge/MATHFORGE",
+      "commit": "13691925fe62e65d5ff175215720d24374091ed9",
+      "path": "catalog/methods/README.md",
+      "blob": "1aa4780e9507ec0a032e3ce1ffa7db54a79c518b",
+      "role": "protected nonlinear dimension antecedent; terminal continuation derivation reconstructed here"
     }
   ],
   "predicates": {
@@ -187,6 +195,15 @@
       "separation_problem"
     ],
     "joint_slice_and_lower_bound": [
+      "separation_problem"
+    ],
+    "full_nonlinear_dimension_even_model": [
+      "separation_problem"
+    ],
+    "all_terminal_planes_excluded": [
+      "separation_problem"
+    ],
+    "strict_saturation_lower_bound": [
       "separation_problem"
     ]
   },
@@ -548,6 +565,34 @@
       "descent": "A k-AND circuit has a common kernel of <=2k linear forms contained in linear structures; intersect with slice space. Joint rank d implies k>=ceil(d/2). A selector subspace U whose nonzero elements are forbidden adds dim U to the joint rank; the lower bound is ceil((dim D+dim U)/2).",
       "failure": "Different slice direction spaces cannot simply be stacked; ignoring anchor differences loses dependence; zero bound is not proof of affineness. Unequal hulls imply unequal supports, but equal hulls do not prove a translation symmetry; a forbidden set need not be a subspace.",
       "cost": "At most 32 slices; small exact Walsh tables or bounded sparse normalization on large quadratic slices. No general efficient acquisition or superlinear lower bound."
+    },
+    {
+      "id": "M-SATURATED-TERMINAL-CONTINUATION",
+      "status": "ANALYTICAL_CANDIDATE",
+      "sources": [
+        "METHOD-V5",
+        "SCC-SYZYGY"
+      ],
+      "conclusion": [
+        "strict_saturation_lower_bound",
+        "?S"
+      ],
+      "premises": [
+        [
+          "full_nonlinear_dimension_even_model",
+          "?S"
+        ],
+        [
+          "all_terminal_planes_excluded",
+          "?S"
+        ]
+      ],
+      "transformation": "Recover possible final product directions from constant second derivatives and extract three joint residual outputs on a complementary space.",
+      "preserved": "Every saturated k-AND circuit on 2k essential nonlinear dimensions has a terminal plane and a shared k-1 AND continuation computing all residual outputs.",
+      "lost": "Budget slack and unsaturated nonlinear dimension need different reasoning.",
+      "descent": "Exclude every plane by derivative failure or joint residual obstruction; nonlinear output span dimension is bounded by gate count. Saturated output span must contain a first affine-product class.",
+      "failure": "Surviving plane is not a circuit existence proof; no conclusion above k+1; independent computation of residuals does not imply joint realization.",
+      "cost": "Exact full truth tables for even n<=8; enumerate Gaussian binomial number of planes, no scalability claim."
     }
   ]
 }

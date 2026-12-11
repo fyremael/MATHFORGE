@@ -18,7 +18,8 @@
       "tests/test_method_abelian.py",
       "tests/test_method_recognition.py",
       "tests/test_method_quadratic.py",
-      "tests/test_method_local_structure.py"
+      "tests/test_method_local_structure.py",
+      "tests/test_method_continuation.py"
     ],
     "prefixes": [
       "catalog/providers/",
